@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202b27">
+  <title>Шахи — локальна гра</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/library.js" defer></script>
+  <script src="/i18n.js" defer></script>
+  <script src="/articles.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="rail">
+      <a class="brand" href="#home" aria-label="Шахи — головна">
+        <span class="brand-mark">♞</span>
+        <span class="brand-copy"><b>ШАХИ</b><small>Локальна гра</small></span>
+      </a>
+      <div class="rail-rule"></div>
+      <nav class="main-nav" aria-label="Головна навігація">
+        <button class="nav-item active" data-view="home"><span class="nav-glyph">⌂</span><span>Головна</span></button>
+        <button class="nav-item" data-view="game"><span class="nav-glyph">▦</span><span>Партія</span></button>
+        <button class="nav-item" data-view="learn"><span class="nav-glyph">▤</span><span>Навчання</span></button>
+        <button class="nav-item" data-view="stats"><span class="nav-glyph">⌁</span><span>Статистика</span></button>
+        <button class="nav-item" data-view="profile"><span class="nav-glyph">♙</span><span>Профіль</span></button>
+        <button class="nav-item" data-view="settings"><span class="nav-glyph">⚙</span><span>Налаштування</span></button>
+      </nav>
+      <div class="rail-spacer"></div>
+      <div class="local-note"><span class="status-dot"></span><span>Працює локально</span><small>Мережа лише для імпорту</small></div>
+      <button class="profile-mini" id="open-profile">
+        <span class="avatar" id="mini-avatar">♟</span>
+        <span class="profile-mini-copy"><b id="mini-name">Гравець</b><small><span id="mini-elo">150</span> Elo</small><small class="profile-mini-description" id="mini-description"></small></span>
+        <span class="chevron">↗</span>
+      </button>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="breadcrumbs"><span>РОБОЧИЙ СТІЛ</span><i>/</i><b id="topbar-section">Партія</b></div>
+        <div class="topbar-actions">
+          <span class="offline-pill"><span class="status-dot"></span> Локально</span>
+          <button class="icon-button" id="top-profile" aria-label="Профіль" title="Профіль">♙</button>
+        </div>
+      </header>
+
+      <section class="view active" id="view-home">
+        <div class="page-heading home-heading">
+          <div><p class="eyebrow">ШАХОВИЙ ПРОСТІР · 00</p><h1>Шахи</h1><p class="page-subtitle">Партії, класичні позиції та власний рейтинг — на одному місці.</p></div>
+          <button class="primary-button" id="home-start-game"><span>＋</span> Почати партію</button>
+        </div>
+        <div class="home-overview">
+          <section class="home-animation-panel">
+            <div class="home-panel-heading"><span class="section-label">НА ДОШЦІ</span><span class="home-loop-label">АНІМАЦІЯ · 20 С</span></div>
+            <div class="home-animation-stage" aria-label="Замкнений обхід коня всіма 64 клітинками">
+              <div class="knight-tour-board" id="knight-tour-board">
+                <div class="knight-tour-grid" id="knight-tour-grid" aria-hidden="true"></div>
+                <svg class="knight-tour-lines" id="knight-tour-lines" viewBox="0 0 8 8" preserveAspectRatio="none" aria-hidden="true"></svg>
+                <span class="knight-tour-shadow" id="knight-tour-shadow"></span>
+                <img class="knight-tour-piece" id="knight-tour-piece" src="/assets/beho.png" alt="Кінь на шаховій дошці" draggable="false">
+              </div>
+              <div class="home-animation-coordinates"><span>a</span><span>b</span><span>c</span><span>d</span><span>e</span><span>f</span><span>g</span><span>h</span></div>
+            </div>
+            <div class="home-animation-caption"><span id="knight-tour-count">Обхід коня · хід 0 / 64</span><span>Обхід коня · 64 стрибки</span></div>
+            <div class="knight-tour-note" id="knight-tour-note" aria-live="polite" hidden>
+              <b>Хід коня · Г-подібний стрибок</b>
+              <p>Дві клітинки в одному напрямку й одна вбік. Кінь перестрибує інші фігури.</p>
+              <p>Кожен стрибок змінює колір поля: парні 64 ходи повертають на стартовий колір.</p>
+              <p>У центрі кінь контролює до 8 полів, у куті — 2. Його цінність — приблизно 3 пішаки; вилка атакує дві цілі за один хід.</p>
+            </div>
+          </section>
+          <section class="home-history-panel">
+            <span class="section-label" data-home-reveal>КОРОТКА ІСТОРІЯ</span>
+            <h2 data-home-reveal>Від чатуранги до сучасної дошки</h2>
+            <p data-home-reveal>Шахи не мають одного відомого автора. Їхнім найдавнішим чітко впізнаваним попередником вважають чатурангу — гру, що існувала в Індії приблизно у VI столітті. Через Персію та арабомовний світ вона поширилася на захід, а правила змінювалися разом із культурою й способом гри.</p>
+            <p data-home-reveal>Наприкінці XV століття в Європі ферзь і слон отримали значно більшу свободу пересування. Партії стали динамічнішими, а сучасний вигляд шахів поступово закріпився. У XIX столітті почали проводити міжнародні турніри: лондонське змагання 1851 року стало одним із перших великих турнірів такого типу. У 1886 році матч Вільгельма Стейніца та Йоганнеса Цукерторта визначив першого офіційного чемпіона світу.</p>
+            <div class="home-history-sources" data-home-reveal><span>Джерела</span><a href="https://www.iranicaonline.org/articles/chess-a-board-game/" target="_blank" rel="noreferrer">Encyclopaedia Iranica</a><a href="https://resources.metmuseum.org/resources/metpublications/pdf/Chess_East_and_West_Past_and_Present_A_Selection_from_the_Gustavus_A_Pfeiffer_Collection.pdf" target="_blank" rel="noreferrer">The Metropolitan Museum of Art</a></div>
+          </section>
+        </div>
+        <section class="home-project-block" aria-labelledby="home-project-title">
+          <span class="section-label" data-home-reveal>ПРО ПРОЄКТ</span>
+          <h2 id="home-project-title" data-home-reveal>Шахи, що залишаються на твоєму комп’ютері</h2>
+          <p data-home-reveal>Це локальна шахова програма: партії, профіль, рейтинг і навчальний прогрес зберігаються на пристрої. Для гри та тренувань інтернет не потрібен; мережа використовується лише тоді, коли ти сам відкриваєш зовнішні шахові ресурси або імпортуєш публічний профіль.</p>
+        </section>
+        <div class="home-lower-row">
+          <div><span class="section-label">ПРАКТИКА</span><h2>Повернись до дошки</h2><p>Обери суперника, контроль часу та почни нову партію.</p></div>
+          <button class="secondary-button" id="home-open-library">Перейти до бібліотеки</button>
+        </div>
+      </section>
+
+      <section class="view" id="view-game">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">ШАХОВА ДОШКА · 01</p>
+            <h1>Партія</h1>
+            <p class="page-subtitle">Зосередься на позиції. Решта — зайве.</p>
+          </div>
+          <button class="primary-button" id="new-game"><span>＋</span> Нова партія</button>
+        </div>
+
+        <div class="game-toolbar">
+          <label class="field-inline"><span>Режим</span>
+            <select id="mode-select">
+              <option value="Гравець проти комп’ютера">Гравець проти комп’ютера</option>
+              <option value="Двоє гравців">Двоє гравців</option>
+              <option value="Комп’ютер проти комп’ютера">Комп’ютер проти комп’ютера</option>
+            </select>
+          </label>
+          <label class="field-inline" id="opponent-field"><span>Суперник</span><select id="opponent-select"></select></label>
+          <label class="field-inline" id="clock-control-field"><span>Контроль часу</span>
+            <select id="clock-select">
+              <option value="0">Без обмеження часу</option>
+              <option value="300">5 хв</option>
+              <option value="600" selected>10 хв</option>
+              <option value="900">15 хв + 10 с</option>
+            </select>
+          </label>
+          <label class="toggle-field"><input id="hints-toggle" type="checkbox" checked><span class="toggle-ui"></span><span>Підказки</span></label>
+        </div>
+
+        <div class="game-layout">
+          <section class="board-column">
+            <div class="player-strip opponent-strip">
+              <div class="player-ident"><span class="player-avatar opponent-avatar" id="opponent-avatar">♟</span><span><b id="opponent-name">Середній</b><small id="opponent-caption">Комп’ютер · 1150 Elo</small></span></div>
+              <span class="turn-mark" id="black-turn-mark"></span>
+              <div class="clock" id="black-clock">10:00</div>
+            </div>
+            <div class="board-wrap">
+              <div class="board-coords files-top" id="files-top"></div>
+              <div class="board-coords ranks-left" id="ranks-left"></div>
+              <div class="chessboard" id="chessboard" role="grid" aria-label="Шахова дошка"></div>
+              <div class="board-coords files-bottom" id="files-bottom"></div>
+              <div class="board-coords ranks-right" id="ranks-right"></div>
+            </div>
+            <div class="player-strip human-strip">
+              <div class="player-ident"><span class="player-avatar human-avatar" id="white-avatar">♟</span><span><b id="white-name">Гравець</b><small id="white-caption">Білі · 150 Elo</small></span></div>
+              <span class="turn-mark active" id="white-turn-mark"></span>
+              <div class="clock active-clock" id="white-clock">10:00</div>
+            </div>
+            <div class="board-actions">
+              <button class="text-action" id="flip-board">↕ Перевернути дошку</button>
+              <span class="board-hint" id="board-hint">Білі ходять першими</span>
+              <button class="text-action" id="show-fen">FEN ↗</button>
+            </div>
+          </section>
+
+          <aside class="game-panel">
+            <div class="panel-status">
+              <div class="status-heading"><span class="status-dot large" id="game-status-dot"></span><span id="game-status">Хід білих</span></div>
+              <div class="status-detail" id="status-detail">Партія готова до початку</div>
+            </div>
+            <div class="panel-section opponent-summary">
+              <div class="section-label">ПОТОЧНИЙ СУПЕРНИК</div>
+              <div class="opponent-card">
+                <div class="opponent-card-avatar" id="opponent-card-avatar">♟</div>
+                <div class="opponent-card-copy"><b id="opponent-card-name">Середній</b><small id="opponent-card-rating">Рівень 2 · 1150 Elo</small></div>
+                <button class="small-icon-button" id="edit-opponent" title="Налаштувати суперника">···</button>
+              </div>
+            </div>
+            <div class="panel-section history-section">
+              <div class="section-heading"><span class="section-label">ЗАПИС ПАРТІЇ</span><span id="move-count">0 ходів</span></div>
+              <div class="move-list" id="move-list"><div class="empty-history"><span>—</span><p>Ходи з’являться тут<br>після першого переміщення</p></div></div>
+            </div>
+            <div class="panel-footer">
+              <button class="secondary-button" id="save-game">Зберегти</button>
+              <button class="secondary-button" id="load-game">Відкрити</button>
+              <button class="secondary-button" id="export-pgn">PGN</button>
+              <input type="file" id="load-file" accept=".json,.fen,.txt" hidden>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="view" id="view-learn">
+        <div class="page-heading">
+          <div><p class="eyebrow">ШАХОВА БІБЛІОТЕКА · 02</p><h1>Навчання</h1><p class="page-subtitle">Книжкова бібліотека, позиції для аналізу та персональна програма з тренером Біхо.</p></div>
+        </div>
+        <div class="library-toolbar">
+          <div class="library-tabs" role="tablist" aria-label="Розділи бібліотеки">
+            <button class="library-tab active" data-library-tab="articles">Статті</button>
+            <button class="library-tab" data-library-tab="famous">Відомі партії</button>
+            <button class="library-tab" data-library-tab="books">Книжкові нотатки</button>
+            <button class="library-tab" data-library-tab="positions">Позиції на дошці</button>
+            <button class="library-tab" data-library-tab="puzzles">Тематичні задачі</button>
+            <button class="library-tab" data-library-tab="games">Партії з книжки</button>
+            <button class="library-tab" data-library-tab="trainer">Гра з тренером</button>
+          </div>
+          <label class="library-search"><span>ПОШУК</span><input id="library-search" type="search" placeholder="Назва, тема або автор…"></label>
+        </div>
+        <div class="library-layout">
+          <aside class="library-index" id="library-index" aria-label="Зміст бібліотеки"></aside>
+          <section class="library-main" id="library-main" aria-live="polite"></section>
+        </div>
+        <p class="library-footnote">Статті написані для цього проєкту; книжкові нотатки — перекази ідей, не дослівні уривки. Зовнішні задачі відкривають Lichess і потребують інтернету; сама шахова програма працює офлайн.</p>
+      </section>
+
+      <section class="view" id="view-profile">
+        <div class="page-heading">
+          <div><p class="eyebrow">ОСОБИСТИЙ ПРОФІЛЬ · 05</p><h1 id="profile-view-name">Гравець</h1><p class="page-subtitle">Рейтинг, результати та інформація про гравця.</p></div>
+          <button class="primary-button" id="profile-edit">Редагувати профіль</button>
+        </div>
+        <section class="profile-view-card">
+          <div class="profile-view-banner" id="profile-view-banner"></div>
+          <div class="profile-view-identity">
+            <span class="profile-view-avatar" id="profile-view-avatar">♟</span>
+            <div class="profile-view-main"><span class="section-label">ГРАВЕЦЬ</span><h2 id="profile-view-name-copy">Гравець</h2><p id="profile-view-description">Опис профілю ще не додано.</p><div class="profile-view-meta"><span id="profile-view-country">Країну не вказано</span><span id="profile-view-theme">Класична</span></div></div>
+            <div class="profile-view-rating"><b id="profile-view-elo">150 Elo</b><small>ПОТОЧНИЙ РЕЙТИНГ</small></div>
+          </div>
+        </section>
+        <div class="profile-view-stats">
+          <div class="stat-tile"><span>Партії</span><b id="profile-view-games">0</b><small>зіграно</small></div>
+          <div class="stat-tile"><span>Перемоги</span><b id="profile-view-wins">0</b><small>у рейтингових партіях</small></div>
+          <div class="stat-tile"><span>Відсоток перемог</span><b id="profile-view-winrate">0%</b><small>від усіх партій</small></div>
+        </div>
+        <section class="stats-card profile-view-chart-card">
+          <div class="stats-card-head"><div><span class="section-label">ІСТОРІЯ РЕЙТИНГУ</span><h2>Elo</h2></div><span class="chart-current" id="profile-view-chart-current">150</span></div>
+          <div class="chart-wrap profile-view-chart" id="profile-view-elo-chart"></div>
+        </section>
+        <p class="profile-view-save-note">Зміни профілю записуються в локальну базу після натискання «Зберегти зміни». Експорт резервної копії доступний у вікні редагування.</p>
+      </section>
+
+      <section class="view" id="view-settings">
+        <div class="page-heading">
+          <div><p class="eyebrow">ЗОВНІШНІЙ ВИГЛЯД · 04</p><h1>Налаштування</h1><p class="page-subtitle">Обери оформлення дошки та робочого простору. Зміни збережуться у профілі.</p></div>
+        </div>
+        <section class="settings-section">
+          <div class="settings-section-head"><div><span class="section-label">ТЕМИ ОФОРМЛЕННЯ</span><h2>Вигляд шахового клубу</h2><p>Тема застосовується одразу до всієї програми.</p></div><span class="settings-current" id="settings-current">Класична</span></div>
+          <div class="theme-picker-grid" id="theme-picker-grid">
+            <button class="theme-choice" data-theme-choice="classic"><span class="theme-preview classic-preview"><i></i><i></i><i></i><i></i></span><span class="theme-choice-copy"><b>Класична</b><small>Папір, шавлія та дубова дошка</small></span><span class="theme-check">✓</span></button>
+            <button class="theme-choice" data-theme-choice="dark"><span class="theme-preview dark-preview"><i></i><i></i><i></i><i></i></span><span class="theme-choice-copy"><b>Темна</b><small>Графіт і приглушений зелений</small></span><span class="theme-check">✓</span></button>
+            <button class="theme-choice" data-theme-choice="sweet"><span class="theme-preview sweet-preview"><i></i><i></i><i></i><i></i></span><span class="theme-choice-copy"><b>Солодке королівство</b><small>Полуничний крем і ваніль</small></span><span class="theme-check">✓</span></button>
+            <button class="theme-choice" data-theme-choice="gothic"><span class="theme-preview gothic-preview"><i></i><i></i><i></i><i></i></span><span class="theme-choice-copy"><b>Готична</b><small>Бордо, чорнило й старий камінь</small></span><span class="theme-check">✓</span></button>
+            <button class="theme-choice" data-theme-choice="newyear-morning"><span class="theme-preview morning-preview"><i></i><i></i><i></i><i></i></span><span class="theme-choice-copy"><b>Новорічна · ранок</b><small>Іній, сніг і ранкове світло</small></span><span class="theme-check">✓</span></button>
+            <button class="theme-choice" data-theme-choice="newyear-evening"><span class="theme-preview evening-preview"><i></i><i></i><i></i><i></i></span><span class="theme-choice-copy"><b>Новорічна · вечір</b><small>Ялиновий ліс і теплі вогні</small></span><span class="theme-check">✓</span></button>
+          </div>
+        </section>
+        <section class="settings-section language-settings">
+          <div class="settings-section-head"><div><span class="section-label">МОВА ІНТЕРФЕЙСУ</span><h2>Мова</h2><p>Пошук доступних мов інтерфейсу.</p></div><span class="settings-current" id="language-current">Українська</span></div>
+          <div class="language-search-row"><input id="language-search-input" type="search" placeholder="Назва мови"><button class="secondary-button" id="language-search-button">Пошук</button></div>
+          <div class="language-results" id="language-results" aria-live="polite"></div>
+        </section>
+        <section class="settings-note"><div class="settings-note-mark">i</div><div><b>Налаштування зберігаються локально</b><p>Вибрана тема й мова залишаються після перезапуску та переносяться разом із резервною копією профілю.</p></div></section>
+      </section>
+
+      <section class="view" id="view-stats">
+        <div class="page-heading">
+          <div><p class="eyebrow">ОСОБИСТИЙ ПРОГРЕС · 03</p><h1>Статистика</h1><p class="page-subtitle">Рейтинг і результати зіграних партій.</p></div>
+          <button class="secondary-button" id="stats-refresh">Оновити дані</button>
+        </div>
+        <div class="stats-summary" id="stats-summary"></div>
+        <div class="stats-layout">
+          <section class="stats-card rating-chart-card"><div class="stats-card-head"><div><span class="section-label">ДИНАМІКА РЕЙТИНГУ</span><h2>Elo</h2></div><span class="chart-current" id="chart-current">150</span></div><div class="chart-wrap" id="elo-chart"></div></section>
+          <section class="stats-card openings-card"><div class="section-label">ЧАСТІ ДЕБЮТИ</div><h2>Перші ходи</h2><div id="opening-list" class="opening-list"></div></section>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head"><div><p class="eyebrow" id="modal-eyebrow">НАЛАШТУВАННЯ</p><h2 id="modal-title">Параметри</h2></div><button class="close-button" id="modal-close" aria-label="Закрити">×</button></div>
+      <div id="modal-body"></div>
+      <div class="modal-foot" id="modal-foot"></div>
+    </section>
+  </div>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,2795 @@
+{
+ "categories": [
+  {
+   "id": "basics",
+   "title": {
+    "uk": "Основи",
+    "en": "Fundamentals"
+   }
+  },
+  {
+   "id": "tactics",
+   "title": {
+    "uk": "Тактика",
+    "en": "Tactics"
+   }
+  },
+  {
+   "id": "openings",
+   "title": {
+    "uk": "Дебюти",
+    "en": "Openings"
+   }
+  },
+  {
+   "id": "strategy",
+   "title": {
+    "uk": "Стратегія",
+    "en": "Strategy"
+   }
+  },
+  {
+   "id": "endgames",
+   "title": {
+    "uk": "Ендшпіль",
+    "en": "Endgames"
+   }
+  },
+  {
+   "id": "history",
+   "title": {
+    "uk": "Історія шахів",
+    "en": "Chess history"
+   }
+  },
+  {
+   "id": "players",
+   "title": {
+    "uk": "Шахісти",
+    "en": "Players"
+   }
+  }
+ ],
+ "sources": {
+  "fide": {
+   "title": "FIDE Laws of Chess",
+   "url": "https://handbook.fide.com/chapter/E012023"
+  },
+  "capablanca": {
+   "title": "J. R. Capablanca, Chess Fundamentals (1921), Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/33870"
+  },
+  "elasker": {
+   "title": "Edward Lasker, Chess Strategy (1915), Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/5614"
+  },
+  "iranica": {
+   "title": "Encyclopaedia Iranica: Chess",
+   "url": "https://www.iranicaonline.org/articles/chess-a-board-game/"
+  },
+  "wp-history": {
+   "title": "Wikipedia: History of chess",
+   "url": "https://en.wikipedia.org/wiki/History_of_chess"
+  },
+  "wp-champions": {
+   "title": "Wikipedia: World Chess Championship",
+   "url": "https://en.wikipedia.org/wiki/World_Chess_Championship"
+  },
+  "wp-london": {
+   "title": "Wikipedia: London 1851 chess tournament",
+   "url": "https://en.wikipedia.org/wiki/London_1851_chess_tournament"
+  },
+  "wp-hypermodern": {
+   "title": "Wikipedia: Hypermodernism",
+   "url": "https://en.wikipedia.org/wiki/Hypermodernism_(chess)"
+  },
+  "wp-steinitz": {
+   "title": "Wikipedia: Wilhelm Steinitz",
+   "url": "https://en.wikipedia.org/wiki/Wilhelm_Steinitz"
+  },
+  "wp-lasker": {
+   "title": "Wikipedia: Emanuel Lasker",
+   "url": "https://en.wikipedia.org/wiki/Emanuel_Lasker"
+  },
+  "wp-capablanca": {
+   "title": "Wikipedia: José Raúl Capablanca",
+   "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Ra%C3%BAl_Capablanca"
+  },
+  "wp-alekhine": {
+   "title": "Wikipedia: Alexander Alekhine",
+   "url": "https://en.wikipedia.org/wiki/Alexander_Alekhine"
+  },
+  "wp-botvinnik": {
+   "title": "Wikipedia: Mikhail Botvinnik",
+   "url": "https://en.wikipedia.org/wiki/Mikhail_Botvinnik"
+  },
+  "wp-tal": {
+   "title": "Wikipedia: Mikhail Tal",
+   "url": "https://en.wikipedia.org/wiki/Mikhail_Tal"
+  },
+  "wp-petrosian": {
+   "title": "Wikipedia: Tigran Petrosian",
+   "url": "https://en.wikipedia.org/wiki/Tigran_Petrosian"
+  },
+  "wp-fischer": {
+   "title": "Wikipedia: Bobby Fischer",
+   "url": "https://en.wikipedia.org/wiki/Bobby_Fischer"
+  },
+  "wp-karpov": {
+   "title": "Wikipedia: Anatoly Karpov",
+   "url": "https://en.wikipedia.org/wiki/Anatoly_Karpov"
+  },
+  "wp-kasparov": {
+   "title": "Wikipedia: Garry Kasparov",
+   "url": "https://en.wikipedia.org/wiki/Garry_Kasparov"
+  },
+  "wp-polgar": {
+   "title": "Wikipedia: Judit Polgár",
+   "url": "https://en.wikipedia.org/wiki/Judit_Polg%C3%A1r"
+  }
+ },
+ "articles": [
+  {
+   "id": "coordinates",
+   "category": "basics",
+   "title": {
+    "uk": "Дошка та координати",
+    "en": "The board and its coordinates"
+   },
+   "intro": {
+    "uk": "Нотація дозволяє записати будь-яку партію кількома знаками.",
+    "en": "Notation lets a whole game be written in a few symbols."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Поля",
+      "en": "Squares"
+     },
+     "p": {
+      "uk": "Вертикалі позначають літерами a–h зліва направо з боку білих, горизонталі — цифрами 1–8 знизу вгору. Поле a1 темне, праворуч унизу в кожного гравця — світле поле.",
+      "en": "Files are lettered a–h from White's left, ranks numbered 1–8 from White's side. a1 is a dark square, and each player has a light square in the right-hand corner."
+     }
+    },
+    {
+     "h": {
+      "uk": "Запис ходів",
+      "en": "Writing moves"
+     },
+     "p": {
+      "uk": "K — король, Q — ферзь, R — тура, B — слон, N — кінь; пішака не позначають. x означає взяття, + шах, # мат, O-O і O-O-O — рокіровку. Наприклад, Nxe5 — кінь бере на e5.\nFEN описує одну позицію рядком, PGN — усю партію разом із заголовками.",
+      "en": "K is king, Q queen, R rook, B bishop, N knight; pawns carry no letter. x marks a capture, + check, # mate, O-O and O-O-O castling. Nxe5 means a knight captures on e5.\nFEN describes one position in a line of text; PGN records a whole game with headers."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Перед партією перевірте: світле поле праворуч, ферзь на полі свого кольору.",
+    "en": "Before a game check: light square on the right, queen on her own colour."
+   },
+   "sources": [
+    "fide"
+   ],
+   "related": [
+    "piece-moves",
+    "special-moves"
+   ]
+  },
+  {
+   "id": "piece-moves",
+   "category": "basics",
+   "title": {
+    "uk": "Як ходять фігури",
+    "en": "How the pieces move"
+   },
+   "intro": {
+    "uk": "Кожна фігура має власну геометрію. Сильні ходи починаються з її розуміння.",
+    "en": "Each piece has its own geometry; good moves start from knowing it."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Далекобійні фігури",
+      "en": "Long-range pieces"
+     },
+     "p": {
+      "uk": "Тура рухається по вертикалях і горизонталях, слон — по діагоналях, ферзь поєднує обидва напрямки. Вони не можуть перестрибувати інші фігури.",
+      "en": "The rook moves along files and ranks, the bishop along diagonals, the queen combines both. None can jump over pieces."
+     }
+    },
+    {
+     "h": {
+      "uk": "Король, кінь, пішак",
+      "en": "King, knight, pawn"
+     },
+     "p": {
+      "uk": "Король ходить на одне поле в будь-якому напрямку й не може ставати під удар. Кінь — два поля по прямій і одне вбік, перестрибуючи фігури. Пішак іде вперед на одне поле (з початкового — на два), а б'є по діагоналі вперед.",
+      "en": "The king moves one square in any direction and never into check. The knight goes two squares one way and one to the side, jumping over pieces. A pawn advances one square (two from its starting square) but captures diagonally forward."
+     }
+    },
+    {
+     "h": {
+      "uk": "Орієнтовна вартість",
+      "en": "Rough values"
+     },
+     "p": {
+      "uk": "Пішак 1, кінь і слон близько 3, тура 5, ферзь 9. Це лише орієнтир: активність фігури може важити більше.",
+      "en": "Pawn 1, knight and bishop about 3, rook 5, queen 9. A guide only: activity can matter more."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Фігура в центрі зазвичай контролює більше полів, ніж на краю.",
+    "en": "A piece in the centre usually controls more squares than one on the edge."
+   },
+   "sources": [
+    "fide"
+   ],
+   "related": [
+    "special-moves",
+    "check-mate"
+   ],
+   "fen": "4k3/8/8/8/3N4/8/8/4K3 w - - 0 1",
+   "caption": {
+    "uk": "Кінь на d4 контролює вісім полів.",
+    "en": "A knight on d4 controls eight squares."
+   }
+  },
+  {
+   "id": "special-moves",
+   "category": "basics",
+   "title": {
+    "uk": "Рокіровка, взяття на проході, перетворення",
+    "en": "Castling, en passant and promotion"
+   },
+   "intro": {
+    "uk": "Три правила, через які найчастіше виникають суперечки.",
+    "en": "Three rules that cause most disputes."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Рокіровка",
+      "en": "Castling"
+     },
+     "p": {
+      "uk": "Король переміщається на два поля до тури, а тура переходить через нього. Не можна, якщо король або ця тура вже ходили, між ними є фігури, король під шахом, проходить через атаковане поле чи потрапляє під шах.",
+      "en": "The king moves two squares toward a rook and the rook jumps over it. Not allowed if either has moved, pieces stand between them, or the king is in check, crosses an attacked square or lands on one."
+     }
+    },
+    {
+     "h": {
+      "uk": "Взяття на проході",
+      "en": "En passant"
+     },
+     "p": {
+      "uk": "Якщо пішак ходить на два поля й стає поруч із пішаком суперника, той може побити його так, ніби він пройшов одне поле. Лише наступним же ходом.",
+      "en": "When a pawn advances two squares and lands beside an enemy pawn, that pawn may capture it as if it had moved one — only on the very next move."
+     }
+    },
+    {
+     "h": {
+      "uk": "Перетворення",
+      "en": "Promotion"
+     },
+     "p": {
+      "uk": "Пішак на останній горизонталі стає ферзем, турою, слоном або конем на вибір гравця. Іноді кінь дає шах, якого не дав би ферзь.",
+      "en": "A pawn reaching the last rank becomes a queen, rook, bishop or knight. Sometimes a knight gives a check a queen could not."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Право на рокіровку й взяття на проході — частина позиції: вони враховуються і в повторенні.",
+    "en": "Castling and en passant rights are part of the position and count for repetition."
+   },
+   "sources": [
+    "fide"
+   ],
+   "related": [
+    "piece-moves",
+    "check-mate"
+   ],
+   "fen": "r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1",
+   "caption": {
+    "uk": "Обидві сторони можуть рокіруватися в обидва боки.",
+    "en": "Both sides may castle either way."
+   }
+  },
+  {
+   "id": "check-mate",
+   "category": "basics",
+   "title": {
+    "uk": "Шах і мат",
+    "en": "Check and checkmate"
+   },
+   "intro": {
+    "uk": "Мета партії — не взяти короля, а не залишити йому захисту.",
+    "en": "The aim is not to capture the king but to leave it no defence."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Три способи врятуватися",
+      "en": "Three ways out"
+     },
+     "p": {
+      "uk": "Відійти королем, побити фігуру, що атакує, або перекрити її лінію. Проти подвійного шаху допомагає лише хід королем.",
+      "en": "Move the king, capture the attacker or block its line. Against a double check only a king move works."
+     }
+    },
+    {
+     "h": {
+      "uk": "Простий мат",
+      "en": "A basic mate"
+     },
+     "p": {
+      "uk": "Тура й король проти короля: тура відрізає горизонталь, королі стають один навпроти одного, і шах по останній горизонталі стає матом.",
+      "en": "Rook and king against king: the rook cuts off a rank, the kings face each other, and a check on the back rank mates."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Оголошуючи шах, спитайте себе, чи наближає він мат.",
+    "en": "When you give check, ask whether it actually brings mate closer."
+   },
+   "sources": [
+    "fide",
+    "capablanca"
+   ],
+   "related": [
+    "draws",
+    "basic-mates"
+   ],
+   "fen": "6k1/8/6K1/8/8/8/8/R7 w - - 0 1",
+   "line": [
+    "1. Ra8#"
+   ]
+  },
+  {
+   "id": "draws",
+   "category": "basics",
+   "title": {
+    "uk": "Коли партія закінчується внічию",
+    "en": "When a game is drawn"
+   },
+   "intro": {
+    "uk": "Нічия — окремий результат зі своїми правилами.",
+    "en": "A draw is a result with rules of its own."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Пат",
+      "en": "Stalemate"
+     },
+     "p": {
+      "uk": "Гравець, чия черга ходити, не має жодного можливого ходу, але його король не під шахом. Це нічия, хоч би яка була перевага в матеріалі.",
+      "en": "The side to move has no legal move and is not in check. It is a draw however large the material edge."
+     }
+    },
+    {
+     "h": {
+      "uk": "Інші нічиї",
+      "en": "Other draws"
+     },
+     "p": {
+      "uk": "Триразове повторення позиції, 50 ходів кожної сторони без взяття й руху пішака, недостатньо матеріалу для мату, згода гравців. За правилами FIDE перші дві нічиї гравець заявляє сам, а п'ятиразове повторення і 75 ходів припиняють партію автоматично. Ця програма фіксує нічию автоматично вже на триразовому повторенні та на 50 ходах.",
+      "en": "Threefold repetition, fifty moves each without a capture or pawn move, insufficient material, and agreement. Under FIDE rules the first two are claimed by a player, while fivefold repetition and 75 moves end the game automatically. This program draws automatically at threefold and at fifty moves."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "З великою перевагою перед кожним ходом перевіряйте, чи має суперник куди ходити.",
+    "en": "When far ahead, check before every move that your opponent still has one."
+   },
+   "sources": [
+    "fide"
+   ],
+   "related": [
+    "check-mate",
+    "opposition"
+   ],
+   "fen": "7k/5K2/6Q1/8/8/8/8/8 b - - 0 1",
+   "caption": {
+    "uk": "Пат: хід чорних, шаху немає, ходів теж.",
+    "en": "Stalemate: Black to move, not in check, no moves."
+   }
+  },
+  {
+   "id": "tactics-intro",
+   "category": "basics",
+   "title": {
+    "uk": "Як шукати тактику",
+    "en": "How to look for tactics"
+   },
+   "intro": {
+    "uk": "Комбінації не з'являються з нічого: у позиції є ознаки.",
+    "en": "Combinations do not come from nowhere: positions show signs."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Порядок огляду",
+      "en": "A search order"
+     },
+     "p": {
+      "uk": "Спершу шахи, потім взяття, потім загрози — свої й суперника. Ці ходи обмежують відповіді, тому їх легше порахувати.",
+      "en": "Checks first, then captures, then threats — yours and your opponent's. Forcing moves limit the replies and are easier to calculate."
+     }
+    },
+    {
+     "h": {
+      "uk": "Сигнали",
+      "en": "Signals"
+     },
+     "p": {
+      "uk": "Незахищені фігури, король і ферзь на одній лінії, перевантажений захисник, слабка остання горизонталь.",
+      "en": "Undefended pieces, king and queen on one line, an overworked defender, a weak back rank."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Перед своїм ходом назвіть усі шахи й взяття, які отримає суперник.",
+    "en": "Before moving, name every check and capture your opponent will have."
+   },
+   "sources": [
+    "capablanca"
+   ],
+   "related": [
+    "fork",
+    "pin",
+    "back-rank"
+   ]
+  },
+  {
+   "id": "fork",
+   "category": "tactics",
+   "title": {
+    "uk": "Вилка і подвійний удар",
+    "en": "Forks and double attacks"
+   },
+   "intro": {
+    "uk": "Один хід створює дві загрози, а відповісти можна лише на одну.",
+    "en": "One move makes two threats and only one can be met."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Вилка конем",
+      "en": "The knight fork"
+     },
+     "p": {
+      "uk": "Кінь атакує поля, яких не перекрити. Вилка з шахом особливо сильна: король мусить відповісти негайно.",
+      "en": "A knight's attack cannot be blocked. A fork with check is strongest because the king must answer at once."
+     }
+    },
+    {
+     "h": {
+      "uk": "Інші подвійні удари",
+      "en": "Other double attacks"
+     },
+     "p": {
+      "uk": "Ферзь, слон, тура, король і навіть пішак можуть напасти на дві цілі. Шукайте незахищені фігури на одній діагоналі чи горизонталі.",
+      "en": "Queens, bishops, rooks, kings and even pawns can hit two targets. Look for loose pieces on a shared diagonal or rank."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Дві незахищені цілі — привід перерахувати всі ходи ферзя й коня.",
+    "en": "Two loose targets are a reason to check every queen and knight move."
+   },
+   "sources": [
+    "capablanca"
+   ],
+   "related": [
+    "tactics-intro",
+    "skewer"
+   ],
+   "fen": "8/8/4k1q1/8/8/8/4N3/K7 w - - 0 1",
+   "line": [
+    "1. Nf4+"
+   ]
+  },
+  {
+   "id": "pin",
+   "category": "tactics",
+   "title": {
+    "uk": "Зв'язка",
+    "en": "The pin"
+   },
+   "intro": {
+    "uk": "Фігура не може або не хоче піти, бо за нею стоїть цінніша.",
+    "en": "A piece cannot or will not move because something more valuable stands behind it."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Абсолютна й відносна",
+      "en": "Absolute and relative"
+     },
+     "p": {
+      "uk": "Якщо позаду король, зв'язана фігура ходити з лінії не має права. Якщо ферзь чи тура — може, але ціною матеріалу.",
+      "en": "If the king is behind, the pinned piece may not leave the line. If a queen or rook is behind, it may, at a material price."
+     }
+    },
+    {
+     "h": {
+      "uk": "Як користуватися",
+      "en": "Using it"
+     },
+     "p": {
+      "uk": "Атакуйте зв'язану фігуру ще раз, найкраще пішаком. Пам'ятайте, що вона погано захищає інші поля.",
+      "en": "Attack the pinned piece again, ideally with a pawn. Remember that it defends poorly."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Зв'язана фігура — ціль і поганий захисник одночасно.",
+    "en": "A pinned piece is both a target and a poor defender."
+   },
+   "sources": [
+    "capablanca"
+   ],
+   "related": [
+    "skewer",
+    "ruy-lopez"
+   ],
+   "fen": "r1bqkbnr/ppp2ppp/2np4/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 4",
+   "line": [
+    "1. d4"
+   ],
+   "caption": {
+    "uk": "Кінь c6 зв'язаний слоном b5, і d4 посилює тиск на e5.",
+    "en": "The c6 knight is pinned by the b5 bishop, and d4 adds pressure on e5."
+   }
+  },
+  {
+   "id": "skewer",
+   "category": "tactics",
+   "title": {
+    "uk": "Наскрізний удар",
+    "en": "The skewer"
+   },
+   "intro": {
+    "uk": "Зв'язка навпаки: попереду цінніша фігура, і коли вона відходить, гине та, що позаду.",
+    "en": "A reversed pin: the valuable piece is in front, and when it steps aside the one behind falls."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Де виникає",
+      "en": "Where it arises"
+     },
+     "p": {
+      "uk": "Найчастіше на відкритих лініях в ендшпілі, коли король і тура чи ферзь стоять на одній прямій.",
+      "en": "Mostly on open lines in endgames, when a king and a rook or queen share a line."
+     }
+    },
+    {
+     "h": {
+      "uk": "Як захиститися",
+      "en": "Defending"
+     },
+     "p": {
+      "uk": "Не виводьте короля на одну лінію з ферзем, коли суперник має вільну туру чи слона.",
+      "en": "Do not leave your king in line with your queen while the opponent has a free rook or bishop."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Шах по лінії варто перевіряти навіть тоді, коли за королем здається порожньо.",
+    "en": "Check every line check, even when the space behind the king looks empty."
+   },
+   "sources": [
+    "capablanca"
+   ],
+   "related": [
+    "pin",
+    "rook-endings"
+   ],
+   "fen": "4q3/8/8/4k3/8/8/8/R5K1 w - - 0 1",
+   "line": [
+    "1. Re1+",
+    "Kd5",
+    "2. Rxe8"
+   ]
+  },
+  {
+   "id": "discovered",
+   "category": "tactics",
+   "title": {
+    "uk": "Відкритий напад і подвійний шах",
+    "en": "Discovered attacks and double check"
+   },
+   "intro": {
+    "uk": "Фігура відходить і відкриває лінію іншій.",
+    "en": "One piece steps away and opens a line for another."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Дві загрози",
+      "en": "Two threats"
+     },
+     "p": {
+      "uk": "Фігура, що відходить, може взяти матеріал або дати шах, поки лінія за нею вже атакує.",
+      "en": "The moving piece can grab material or give check while the uncovered line attacks something else."
+     }
+    },
+    {
+     "h": {
+      "uk": "Подвійний шах",
+      "en": "Double check"
+     },
+     "p": {
+      "uk": "Якщо обидві фігури дають шах, ні взяти, ні перекрити їх одним ходом не можна — король мусить тікати.",
+      "en": "When both give check, neither blocking nor capturing helps: the king must run."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Ваші фігури на одній лінії з чужим ферзем — це прихована загроза.",
+    "en": "Two of your pieces lined up with an enemy queen form a hidden threat."
+   },
+   "sources": [
+    "capablanca"
+   ],
+   "related": [
+    "pin",
+    "fork"
+   ],
+   "fen": "3q3k/7p/8/8/8/3B4/8/3R2K1 w - - 0 1",
+   "line": [
+    "1. Bxh7",
+    "Kxh7",
+    "2. Rxd8"
+   ],
+   "caption": {
+    "uk": "Слон віддається, щоб відкрити туру проти ферзя.",
+    "en": "The bishop is given to open the rook against the queen."
+   }
+  },
+  {
+   "id": "attraction",
+   "category": "tactics",
+   "title": {
+    "uk": "Відволікання й заманювання",
+    "en": "Deflection and attraction"
+   },
+   "intro": {
+    "uk": "Інколи ціль захищена, але захисника можна змусити піти або фігуру — прийти туди, де їй гірше.",
+    "en": "Sometimes a target is defended, but the defender can be forced away, or a piece lured somewhere worse."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Відволікання",
+      "en": "Deflection"
+     },
+     "p": {
+      "uk": "Жертва змушує фігуру залишити поле чи лінію, які вона охороняла.",
+      "en": "A sacrifice forces a piece off the square or line it guarded."
+     }
+    },
+    {
+     "h": {
+      "uk": "Заманювання",
+      "en": "Attraction"
+     },
+     "p": {
+      "uk": "Жертва притягує короля чи фігуру на поле, де чекає вилка або мат. У прикладі тура мусить узяти ферзя й замуровує власного короля.",
+      "en": "A sacrifice drags the king or a piece to a square where a fork or mate waits. In the example the rook must take the queen and buries its own king."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Спитайте, яку саме роботу виконує кожен захисник.",
+    "en": "Ask what job each defender is doing."
+   },
+   "sources": [
+    "capablanca"
+   ],
+   "related": [
+    "back-rank",
+    "overloading"
+   ],
+   "fen": "r6k/6pp/7N/8/2Q5/8/8/6K1 w - - 0 1",
+   "line": [
+    "1. Qg8+",
+    "Rxg8",
+    "2. Nf7#"
+   ],
+   "caption": {
+    "uk": "Задушений мат: жертва ферзя на g8.",
+    "en": "Smothered mate after a queen sacrifice on g8."
+   }
+  },
+  {
+   "id": "zwischenzug",
+   "category": "tactics",
+   "title": {
+    "uk": "Проміжний хід і звільнення лінії",
+    "en": "Zwischenzug and clearance"
+   },
+   "intro": {
+    "uk": "Очікуваний хід не обов'язково треба робити зараз.",
+    "en": "The expected move need not be played yet."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Проміжний хід",
+      "en": "Zwischenzug"
+     },
+     "p": {
+      "uk": "Замість того щоб одразу відповісти на взяття, гравець вставляє шах чи сильнішу загрозу, а матеріал повертає потім — уже на кращих умовах.",
+      "en": "Instead of recapturing at once, a player inserts a check or bigger threat and takes the material back later on better terms."
+     }
+    },
+    {
+     "h": {
+      "uk": "Звільнення поля або лінії",
+      "en": "Clearance"
+     },
+     "p": {
+      "uk": "Власна фігура заважає: її віддають або відводять з темпом, щоб на це поле чи лінію вийшла інша.",
+      "en": "Your own piece is in the way: give it up or move it with tempo so another can use the square or line."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Під час розмінів рахуйте не лише взяття, а й шахи між ними.",
+    "en": "During exchanges, calculate the checks in between as well as the captures."
+   },
+   "sources": [
+    "capablanca"
+   ],
+   "related": [
+    "discovered",
+    "tactics-intro"
+   ]
+  },
+  {
+   "id": "overloading",
+   "category": "tactics",
+   "title": {
+    "uk": "Перевантаження захисника",
+    "en": "Overloading"
+   },
+   "intro": {
+    "uk": "Одна фігура не може виконувати дві термінові роботи.",
+    "en": "One piece cannot do two urgent jobs."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Як знайти",
+      "en": "Finding it"
+     },
+     "p": {
+      "uk": "Випишіть, що захищає кожна фігура суперника. Якщо вона тримає два поля, атакуйте одне й змусьте залишити друге.",
+      "en": "List what each enemy piece defends. If one holds two points, attack one and make it abandon the other."
+     }
+    },
+    {
+     "h": {
+      "uk": "Приклад ідеї",
+      "en": "The idea"
+     },
+     "p": {
+      "uk": "Тура, яка прикриває останню горизонталь і водночас захищає коня, не зможе взяти на коні без ризику дістати мат.",
+      "en": "A rook guarding the back rank and a knight at once cannot recapture for the knight without allowing mate."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Захисник, зайнятий двома справами, по суті не захищає жодної.",
+    "en": "A defender with two duties often performs neither."
+   },
+   "sources": [
+    "capablanca"
+   ],
+   "related": [
+    "attraction",
+    "back-rank"
+   ]
+  },
+  {
+   "id": "back-rank",
+   "category": "tactics",
+   "title": {
+    "uk": "Слабкість останньої горизонталі",
+    "en": "Back-rank weakness"
+   },
+   "intro": {
+    "uk": "Пішаки, що захищають короля, можуть забрати в нього всі виходи.",
+    "en": "The pawns that shelter a king can also take away its exits."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Ознаки",
+      "en": "Signs"
+     },
+     "p": {
+      "uk": "Король на першій чи восьмій горизонталі, пішаки перед ним не рухалися, а на горизонталі мало захисників.",
+      "en": "The king on its first rank, unmoved pawns in front and few defenders along the rank."
+     }
+    },
+    {
+     "h": {
+      "uk": "Профілактика",
+      "en": "Prevention"
+     },
+     "p": {
+      "uk": "Вчасний хід h3 чи g3 дає королю кватирку. Але робіть його, коли є час: кожен пішаковий хід щось послаблює.",
+      "en": "A timely h3 or g3 makes a loophole. Do it when there is time: every pawn move weakens something."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Перш ніж вивести останню туру з першої горизонталі, перевірте шахи на ній.",
+    "en": "Before moving the last rook off your back rank, check for checks there."
+   },
+   "sources": [
+    "capablanca"
+   ],
+   "related": [
+    "attraction",
+    "rook-endings"
+   ],
+   "fen": "3r2k1/5ppp/8/8/8/8/4QPPP/4R1K1 w - - 0 1",
+   "line": [
+    "1. Qe8+",
+    "Rxe8",
+    "2. Rxe8#"
+   ]
+  },
+  {
+   "id": "open-games",
+   "category": "openings",
+   "title": {
+    "uk": "Відкриті, напіввідкриті та закриті дебюти",
+    "en": "Open, semi-open and closed games"
+   },
+   "intro": {
+    "uk": "Перші два ходи визначають характер боротьби.",
+    "en": "The first two moves set the character of the fight."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Три групи",
+      "en": "Three groups"
+     },
+     "p": {
+      "uk": "Відкриті починаються 1.e4 e5; напіввідкриті — 1.e4 з іншою відповіддю; закриті — 1.d4 d5. Окремо стоять індійські захисти та флангові початки.",
+      "en": "Open games start 1.e4 e5; semi-open games answer 1.e4 differently; closed games start 1.d4 d5. Indian defences and flank openings stand apart."
+     }
+    },
+    {
+     "h": {
+      "uk": "Спільні принципи",
+      "en": "Shared principles"
+     },
+     "p": {
+      "uk": "Боротися за центр, розвивати коней і слонів, сховати короля, поєднати тури. Типові помилки: багато ходів однією фігурою й ранній вихід ферзя.",
+      "en": "Fight for the centre, develop knights and bishops, castle, connect the rooks. Typical mistakes: moving one piece repeatedly and bringing the queen out early."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Дебют треба розуміти: запитуйте, що кожен хід робить для центру й розвитку.",
+    "en": "Understand the opening: ask what each move does for the centre and development."
+   },
+   "sources": [
+    "elasker",
+    "capablanca"
+   ],
+   "related": [
+    "italian",
+    "ruy-lopez",
+    "sicilian"
+   ],
+   "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq e6 0 2",
+   "line": [
+    "1. e4",
+    "e5"
+   ]
+  },
+  {
+   "id": "italian",
+   "category": "openings",
+   "title": {
+    "uk": "Італійська партія",
+    "en": "Italian Game"
+   },
+   "intro": {
+    "uk": "Природний розвиток і швидкий тиск на f7.",
+    "en": "Natural development and quick pressure on f7."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Ідеї білих",
+      "en": "White's ideas"
+     },
+     "p": {
+      "uk": "Слон c4 дивиться на f7. Плани: c3 і d4 для сильного центру або спокійне d3 з маневром коня b1–d2–f1–g3.",
+      "en": "The c4 bishop eyes f7. Plans: c3 and d4 for a big centre, or a quiet d3 with the knight route b1–d2–f1–g3."
+     }
+    },
+    {
+     "h": {
+      "uk": "Ідеї чорних і помилки",
+      "en": "Black's ideas and pitfalls"
+     },
+     "p": {
+      "uk": "Чорні відповідають Bc5 або Nf6, вчасно грають d6 чи d5. Поширена помилка — h6 замість розвитку, коли загрози ще немає.",
+      "en": "Black replies with Bc5 or Nf6 and times d6 or d5. A common error is an early h6 instead of developing when nothing is threatened."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Центр d4 сильний лише тоді, коли фігури готові його підтримати.",
+    "en": "A d4 centre is strong only when the pieces are ready to back it."
+   },
+   "sources": [
+    "elasker"
+   ],
+   "related": [
+    "ruy-lopez",
+    "open-games"
+   ],
+   "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+   "line": [
+    "1. e4",
+    "e5",
+    "2. Nf3",
+    "Nc6",
+    "3. Bc4",
+    "Bc5"
+   ]
+  },
+  {
+   "id": "ruy-lopez",
+   "category": "openings",
+   "title": {
+    "uk": "Іспанська партія",
+    "en": "Ruy Lopez"
+   },
+   "intro": {
+    "uk": "Тиск на коня, який захищає центральний пішак e5.",
+    "en": "Pressure on the knight that guards e5."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Задум",
+      "en": "The point"
+     },
+     "p": {
+      "uk": "3.Bb5 не виграє пішака одразу, але створює довгий тиск. Після 3...a6 4.Ba4 Nf6 5.O-O білі будують центр ходами Re1, c3, d4.",
+      "en": "3.Bb5 does not win a pawn at once but creates lasting pressure. After 3...a6 4.Ba4 Nf6 5.O-O White builds with Re1, c3 and d4."
+     }
+    },
+    {
+     "h": {
+      "uk": "Плани чорних",
+      "en": "Black's plans"
+     },
+     "p": {
+      "uk": "Відігнати слона пішаками a6 і b5, тримати e5 ходом d6, контратакувати ...c5 або ...d5. Не квапитися з ходами, що лишають слабкі поля на ферзевому фланзі.",
+      "en": "Chase the bishop with a6 and b5, hold e5 with d6, counter with ...c5 or ...d5, and avoid careless queenside weaknesses."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Іспанська вчить терпінню: перевага виростає з дрібниць.",
+    "en": "The Ruy Lopez teaches patience: the edge grows from small things."
+   },
+   "sources": [
+    "elasker",
+    "capablanca"
+   ],
+   "related": [
+    "italian",
+    "pin"
+   ],
+   "fen": "r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+   "line": [
+    "1. e4",
+    "e5",
+    "2. Nf3",
+    "Nc6",
+    "3. Bb5"
+   ]
+  },
+  {
+   "id": "sicilian",
+   "category": "openings",
+   "title": {
+    "uk": "Сицилійський захист",
+    "en": "Sicilian Defence"
+   },
+   "intro": {
+    "uk": "Чорні борються за d4 флангом і отримують несиметричну гру.",
+    "en": "Black fights for d4 from the flank and gets an unbalanced game."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Структура",
+      "en": "Structure"
+     },
+     "p": {
+      "uk": "Після 2.Nf3 і 3.d4 cxd4 білі мають більше простору, а чорні — зайвий центральний пішак і напіввідкриту вертикаль c.",
+      "en": "After 2.Nf3 and 3.d4 cxd4 White has more space; Black has an extra central pawn and the half-open c-file."
+     }
+    },
+    {
+     "h": {
+      "uk": "Плани й помилки",
+      "en": "Plans and mistakes"
+     },
+     "p": {
+      "uk": "Білі часто атакують на королівському фланзі, чорні тиснуть по лінії c. Чорним небезпечно забути про розвиток і короля; білим — атакувати без підготовки.",
+      "en": "White often attacks on the kingside, Black presses down the c-file. Black must not neglect development and king safety; White must not attack unprepared."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Несиметрія дає шанси обом: той, хто грає пасивно, програє першим.",
+    "en": "Asymmetry gives both sides chances; the passive player loses them."
+   },
+   "sources": [
+    "elasker"
+   ],
+   "related": [
+    "french",
+    "caro-kann"
+   ],
+   "fen": "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R b KQkq - 2 5",
+   "line": [
+    "1. e4",
+    "c5",
+    "2. Nf3",
+    "d6",
+    "3. d4",
+    "cxd4",
+    "4. Nxd4",
+    "Nf6",
+    "5. Nc3"
+   ]
+  },
+  {
+   "id": "french",
+   "category": "openings",
+   "title": {
+    "uk": "Французький захист",
+    "en": "French Defence"
+   },
+   "intro": {
+    "uk": "Міцний центр і боротьба за рахунок пішакових ланцюгів.",
+    "en": "A solid centre and a fight of pawn chains."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Ланцюг",
+      "en": "The chain"
+     },
+     "p": {
+      "uk": "Після 3.e5 білі мають простір на королівському фланзі. Чорні атакують основу ланцюга ходом ...c5, пізніше ...f6.",
+      "en": "After 3.e5 White has kingside space. Black attacks the base of the chain with ...c5 and later ...f6."
+     }
+    },
+    {
+     "h": {
+      "uk": "Проблемний слон",
+      "en": "The problem bishop"
+     },
+     "p": {
+      "uk": "Слон c8 замкнений пішаком e6. Чорні намагаються його обміняти або вивести після ...b6.",
+      "en": "The c8 bishop is shut in by e6. Black tries to exchange it or free it with ...b6."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Атакуйте основу пішакового ланцюга, а не його вершину.",
+    "en": "Attack the base of a pawn chain, not its tip."
+   },
+   "sources": [
+    "elasker"
+   ],
+   "related": [
+    "caro-kann",
+    "pawn-structures"
+   ],
+   "fen": "rnbqkbnr/ppp2ppp/4p3/3pP3/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3",
+   "line": [
+    "1. e4",
+    "e6",
+    "2. d4",
+    "d5",
+    "3. e5"
+   ]
+  },
+  {
+   "id": "caro-kann",
+   "category": "openings",
+   "title": {
+    "uk": "Захист Каро–Канн",
+    "en": "Caro-Kann Defence"
+   },
+   "intro": {
+    "uk": "Чорні готують ...d5, не замикаючи білопольного слона.",
+    "en": "Black prepares ...d5 without shutting in the light bishop."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Перевага задуму",
+      "en": "The idea's merit"
+     },
+     "p": {
+      "uk": "1...c6 і 2...d5 дають міцну структуру, а слон виходить на f5 або g4 до ходу ...e6.",
+      "en": "1...c6 and 2...d5 give a sound structure, and the bishop comes out to f5 or g4 before ...e6."
+     }
+    },
+    {
+     "h": {
+      "uk": "Що пильнувати",
+      "en": "What to watch"
+     },
+     "p": {
+      "uk": "Чорні трохи відстають у просторі. Після 3.e5 Bf5 важливо вчасно зіграти ...c5 і не дати зловити слона ходами g4 та h4.",
+      "en": "Black has slightly less space. After 3.e5 Bf5, time ...c5 and do not let the bishop be trapped by g4 and h4."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Міцність — не пасивність: контрудар у центрі все одно потрібен.",
+    "en": "Solidity is not passivity: the central counterblow is still needed."
+   },
+   "sources": [
+    "elasker"
+   ],
+   "related": [
+    "french",
+    "slav"
+   ],
+   "fen": "rn1qkbnr/pp2pppp/2p5/3pPb2/3P4/8/PPP2PPP/RNBQKBNR w KQkq - 1 4",
+   "line": [
+    "1. e4",
+    "c6",
+    "2. d4",
+    "d5",
+    "3. e5",
+    "Bf5"
+   ]
+  },
+  {
+   "id": "queens-gambit",
+   "category": "openings",
+   "title": {
+    "uk": "Ферзевий гамбіт",
+    "en": "Queen's Gambit"
+   },
+   "intro": {
+    "uk": "Білі пропонують фланговий пішак, щоб відтягнути чорних із центру.",
+    "en": "White offers a wing pawn to draw Black off the centre."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Прийнятий і відхилений",
+      "en": "Accepted and declined"
+     },
+     "p": {
+      "uk": "Після 2...dxc4 білі зазвичай повертають пішака: спроба його втримати коштує чорним позиції. Після 2...e6 виникає міцна, але тіснувата структура.",
+      "en": "After 2...dxc4 White normally regains the pawn: clinging to it costs Black the position. After 2...e6 Black is solid but a little cramped."
+     }
+    },
+    {
+     "h": {
+      "uk": "Плани",
+      "en": "Plans"
+     },
+     "p": {
+      "uk": "Білі грають по лінії c, інколи проводять атаку меншості b4–b5. Чорні звільняються ходами ...c5 або ...e5.",
+      "en": "White uses the c-file and sometimes a minority attack with b4–b5. Black frees the game with ...c5 or ...e5."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Це не справжня жертва: головна ставка — центр.",
+    "en": "It is not a real sacrifice: the stake is the centre."
+   },
+   "sources": [
+    "elasker",
+    "capablanca"
+   ],
+   "related": [
+    "slav",
+    "open-files"
+   ],
+   "fen": "rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq c3 0 2",
+   "line": [
+    "1. d4",
+    "d5",
+    "2. c4"
+   ]
+  },
+  {
+   "id": "slav",
+   "category": "openings",
+   "title": {
+    "uk": "Слов'янський захист",
+    "en": "Slav Defence"
+   },
+   "intro": {
+    "uk": "Пішак c6 підтримує d5 і залишає слону c8 дорогу.",
+    "en": "The c6 pawn supports d5 and leaves the c8 bishop free."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Задум",
+      "en": "The point"
+     },
+     "p": {
+      "uk": "Порівняно з 2...e6 чорні можуть вивести слона на f5. У головних варіантах вони беруть на c4 й повертаються до боротьби за e4.",
+      "en": "Unlike 2...e6, Black can develop the bishop to f5. In main lines Black takes on c4 and then contests e4."
+     }
+    },
+    {
+     "h": {
+      "uk": "Типова помилка",
+      "en": "A typical mistake"
+     },
+     "p": {
+      "uk": "Розвинути слона раніше, ніж перевірено Qb3: пішак b7 залишається без захисника.",
+      "en": "Developing the bishop without checking Qb3, which hits the now undefended b7 pawn."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Перед виходом слона з c8 перевірте, хто захистить b7.",
+    "en": "Before the c8 bishop leaves, check who will guard b7."
+   },
+   "sources": [
+    "elasker"
+   ],
+   "related": [
+    "queens-gambit",
+    "caro-kann"
+   ],
+   "fen": "rn1qkb1r/pp2pppp/2p2n2/5b2/P1pP4/2N2N2/1P2PPPP/R1BQKB1R w KQkq - 1 6",
+   "line": [
+    "1. d4",
+    "d5",
+    "2. c4",
+    "c6",
+    "3. Nf3",
+    "Nf6",
+    "4. Nc3",
+    "dxc4",
+    "5. a4",
+    "Bf5"
+   ]
+  },
+  {
+   "id": "indian",
+   "category": "openings",
+   "title": {
+    "uk": "Індійські захисти",
+    "en": "Indian Defences"
+   },
+   "intro": {
+    "uk": "Чорні спершу контролюють центр фігурами, а пішаками атакують пізніше.",
+    "en": "Black first controls the centre with pieces and strikes with pawns later."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Основні гілки",
+      "en": "Main branches"
+     },
+     "p": {
+      "uk": "Староіндійський (...g6, ...Bg7, ...d6), Німцовича (...e6, ...Bb4), ферзевоіндійський (...e6, ...b6), Грюнфельда (...g6, ...d5).",
+      "en": "King's Indian (...g6, ...Bg7, ...d6), Nimzo-Indian (...e6, ...Bb4), Queen's Indian (...e6, ...b6), Grünfeld (...g6, ...d5)."
+     }
+    },
+    {
+     "h": {
+      "uk": "Ризик",
+      "en": "The risk"
+     },
+     "p": {
+      "uk": "Якщо контрудар ...e5, ...c5 чи ...d5 запізнюється, великий білий центр просто задушить чорних.",
+      "en": "If the counterblow ...e5, ...c5 or ...d5 comes too late, White's big centre simply squeezes Black."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Віддаючи центр, заздалегідь знайте, чим його атакуватимете.",
+    "en": "If you concede the centre, know how you will attack it."
+   },
+   "sources": [
+    "wp-hypermodern"
+   ],
+   "related": [
+    "queens-gambit",
+    "hypermodern"
+   ],
+   "fen": "rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 0 5",
+   "line": [
+    "1. d4",
+    "Nf6",
+    "2. c4",
+    "g6",
+    "3. Nc3",
+    "Bg7",
+    "4. e4",
+    "d6"
+   ]
+  },
+  {
+   "id": "pawn-structures",
+   "category": "strategy",
+   "title": {
+    "uk": "Пішакові структури",
+    "en": "Pawn structures"
+   },
+   "intro": {
+    "uk": "Пішаки не ходять назад, тому структура диктує плани надовго.",
+    "en": "Pawns never go back, so the structure dictates plans for a long time."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Слабкості",
+      "en": "Weaknesses"
+     },
+     "p": {
+      "uk": "Ізольований пішак не має сусідів, здвоєні стоять один за одним, відсталий не може просунутися. Їх атакують фігурами.",
+      "en": "An isolated pawn has no neighbours, doubled pawns stand in file, a backward pawn cannot advance. Pieces attack them."
+     }
+    },
+    {
+     "h": {
+      "uk": "Сила",
+      "en": "Strengths"
+     },
+     "p": {
+      "uk": "Прохідний пішак і пішакова більшість на фланзі дають план на ендшпіль. Ізольований пішак у центрі натомість дає простір і активність у мітельшпілі.",
+      "en": "A passed pawn or a wing majority gives an endgame plan. An isolated centre pawn, on the other hand, offers space and activity in the middlegame."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Перед ходом пішаком спитайте, які поля він залишає назавжди.",
+    "en": "Before a pawn move, ask which squares it abandons for good."
+   },
+   "sources": [
+    "elasker"
+   ],
+   "related": [
+    "weak-squares",
+    "planning"
+   ]
+  },
+  {
+   "id": "open-files",
+   "category": "strategy",
+   "title": {
+    "uk": "Відкриті вертикалі",
+    "en": "Open files"
+   },
+   "intro": {
+    "uk": "Турам потрібні лінії без власних пішаків.",
+    "en": "Rooks need files free of their own pawns."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Захоплення лінії",
+      "en": "Taking the file"
+     },
+     "p": {
+      "uk": "Поставте туру на відкриту вертикаль, підтримайте другою, шукайте поле вторгнення на сьомій горизонталі.",
+      "en": "Put a rook on the open file, double behind it and look for an entry point on the seventh rank."
+     }
+    },
+    {
+     "h": {
+      "uk": "Коли лінія нічого не дає",
+      "en": "When a file gives nothing"
+     },
+     "p": {
+      "uk": "Якщо всі поля вторгнення захищені, сама лінія не є перевагою. Тоді створіть другу слабкість.",
+      "en": "If every entry square is covered, the file alone is no advantage; create a second weakness."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Цінність відкритої лінії — в полях, куди по ній можна зайти.",
+    "en": "An open file is worth the squares it lets you enter."
+   },
+   "sources": [
+    "elasker",
+    "capablanca"
+   ],
+   "related": [
+    "rook-endings",
+    "piece-activity"
+   ]
+  },
+  {
+   "id": "weak-squares",
+   "category": "strategy",
+   "title": {
+    "uk": "Слабкі поля й форпости",
+    "en": "Weak squares and outposts"
+   },
+   "intro": {
+    "uk": "Поле слабке, якщо його вже не захистити пішаком.",
+    "en": "A square is weak when no pawn can defend it any more."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Форпост",
+      "en": "The outpost"
+     },
+     "p": {
+      "uk": "Кінь, підтриманий пішаком на слабкому полі в чужому таборі, часто сильніший за туру. Його важко прогнати.",
+      "en": "A pawn-supported knight on a weak square in enemy territory can rival a rook and is hard to dislodge."
+     }
+    },
+    {
+     "h": {
+      "uk": "Боротьба",
+      "en": "Fighting it"
+     },
+     "p": {
+      "uk": "Захисник намагається обміняти фігуру, яка може зайняти слабке поле, або не допустити її туди.",
+      "en": "The defender tries to exchange the piece that could use the square, or keep it away."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Спершу знайдіть поле, потім — фігуру, яку туди вести.",
+    "en": "Find the square first, then the piece to take there."
+   },
+   "sources": [
+    "elasker"
+   ],
+   "related": [
+    "pawn-structures",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "piece-activity",
+   "category": "strategy",
+   "title": {
+    "uk": "Активність фігур і простір",
+    "en": "Piece activity and space"
+   },
+   "intro": {
+    "uk": "Фігура варта стільки, скільки вона робить.",
+    "en": "A piece is worth what it does."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Найгірша фігура",
+      "en": "The worst piece"
+     },
+     "p": {
+      "uk": "Якщо плану немає, знайдіть найменш активну фігуру й поліпшіть її.",
+      "en": "With no plan in sight, find your least active piece and improve it."
+     }
+    },
+    {
+     "h": {
+      "uk": "Перевага в просторі",
+      "en": "Space advantage"
+     },
+     "p": {
+      "uk": "Більше простору — легше перекидати фігури. Володар простору зазвичай уникає розмінів, тісна сторона їх шукає.",
+      "en": "More space makes regrouping easier. The side with space usually avoids exchanges; the cramped side seeks them."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Добрий маневр часто сильніший за загрозу в один хід.",
+    "en": "A good manoeuvre is often stronger than a one-move threat."
+   },
+   "sources": [
+    "elasker",
+    "capablanca"
+   ],
+   "related": [
+    "open-files",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "king-safety",
+   "category": "strategy",
+   "title": {
+    "uk": "Безпека короля",
+    "en": "King safety"
+   },
+   "intro": {
+    "uk": "Атакувати можна лише маючи тил.",
+    "en": "You can only attack with your own rear secure."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Укриття",
+      "en": "Shelter"
+     },
+     "p": {
+      "uk": "Три пішаки перед рокірованим королем — найміцніше укриття, поки вони не рухалися.",
+      "en": "Three unmoved pawns in front of a castled king are the sturdiest shelter."
+     }
+    },
+    {
+     "h": {
+      "uk": "Коли атакувати",
+      "en": "When to attack"
+     },
+     "p": {
+      "uk": "Коли фігур біля чужого короля більше, ніж захисників, є відкриті лінії, а центр під контролем.",
+      "en": "When you have more pieces near the enemy king than it has defenders, lines are open and the centre is under control."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Не рухайте пішаків перед королем без конкретної причини.",
+    "en": "Do not move the pawns in front of your king without a concrete reason."
+   },
+   "sources": [
+    "elasker"
+   ],
+   "related": [
+    "back-rank",
+    "planning"
+   ]
+  },
+  {
+   "id": "exchanges",
+   "category": "strategy",
+   "title": {
+    "uk": "Розміни",
+    "en": "Exchanges"
+   },
+   "intro": {
+    "uk": "Важливо не те, що знято з дошки, а те, що залишилося.",
+    "en": "What matters is not what leaves the board but what stays."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Коли мінятися",
+      "en": "When to trade"
+     },
+     "p": {
+      "uk": "Маючи зайвий матеріал, міняйте фігури, а не пішаків. Обмінюйте свою пасивну фігуру на активну чужу.",
+      "en": "Ahead in material, trade pieces rather than pawns. Trade your passive piece for an active enemy one."
+     }
+    },
+    {
+     "h": {
+      "uk": "Коли ні",
+      "en": "When not to"
+     },
+     "p": {
+      "uk": "Не міняйтеся, якщо атакуєте або маєте більше простору. Перед кожним розміном уявіть позицію після нього.",
+      "en": "Keep pieces when attacking or holding more space. Picture the position after each trade first."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Розмін — це вибір ендшпілю.",
+    "en": "Every exchange is a choice of endgame."
+   },
+   "sources": [
+    "capablanca",
+    "elasker"
+   ],
+   "related": [
+    "piece-activity",
+    "king-pawn"
+   ]
+  },
+  {
+   "id": "planning",
+   "category": "strategy",
+   "title": {
+    "uk": "План і профілактика",
+    "en": "Planning and prophylaxis"
+   },
+   "intro": {
+    "uk": "План — це відповідь на те, чого вимагає позиція.",
+    "en": "A plan answers what the position asks for."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Скласти план",
+      "en": "Making a plan"
+     },
+     "p": {
+      "uk": "Порівняйте королів, структуру, активність і відкриті лінії. Виберіть одну ціль, яку реально посилити за два-три ходи.",
+      "en": "Compare kings, structure, activity and open lines. Choose one goal you can advance in two or three moves."
+     }
+    },
+    {
+     "h": {
+      "uk": "Профілактика",
+      "en": "Prophylaxis"
+     },
+     "p": {
+      "uk": "Спитайте, що зробив би суперник, якби був його хід. Інколи найсильніше — запобігти цьому.",
+      "en": "Ask what the opponent would do if it were their move. Sometimes the strongest choice is to prevent it."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Поганий план можна виправити; гра без плану просто пливе.",
+    "en": "A flawed plan can be corrected; planless play just drifts."
+   },
+   "sources": [
+    "elasker",
+    "capablanca"
+   ],
+   "related": [
+    "pawn-structures",
+    "weak-squares"
+   ]
+  },
+  {
+   "id": "basic-mates",
+   "category": "endgames",
+   "title": {
+    "uk": "Мати самотньому королю",
+    "en": "Mating a lone king"
+   },
+   "intro": {
+    "uk": "Перевагу треба вміти довести до кінця.",
+    "en": "An advantage still has to be converted."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Тура чи ферзь",
+      "en": "Rook or queen"
+     },
+     "p": {
+      "uk": "Відріжте королю горизонталі, підведіть свого короля, відтісніть на край. З ферзем стережіться пату: тримайтеся на відстані ходу коня.",
+      "en": "Cut off ranks, bring up your king, drive the enemy to the edge. With a queen, beware stalemate: keep a knight's move away."
+     }
+    },
+    {
+     "h": {
+      "uk": "Два слони",
+      "en": "Two bishops"
+     },
+     "p": {
+      "uk": "Слони поруч створюють стіну по діагоналях; мат можливий у куті з допомогою короля.",
+      "en": "Bishops side by side build a diagonal wall; mate happens in a corner with the king's help."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Без участі власного короля ці мати не ставляться.",
+    "en": "None of these mates works without your king."
+   },
+   "sources": [
+    "capablanca"
+   ],
+   "related": [
+    "check-mate",
+    "draws"
+   ],
+   "fen": "6k1/8/6K1/8/8/8/8/R7 w - - 0 1",
+   "line": [
+    "1. Ra8#"
+   ]
+  },
+  {
+   "id": "king-pawn",
+   "category": "endgames",
+   "title": {
+    "uk": "Правило квадрата",
+    "en": "The rule of the square"
+   },
+   "intro": {
+    "uk": "Чи наздожене король прохідного пішака — видно без розрахунку ходів.",
+    "en": "Whether a king catches a passed pawn can be seen without calculating."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Квадрат",
+      "en": "The square"
+     },
+     "p": {
+      "uk": "Уявіть квадрат від пішака до поля перетворення. Якщо король, маючи хід, може в нього вступити, він наздоганяє.",
+      "en": "Draw a square from the pawn to its promotion square. If the king, to move, can step inside, it catches the pawn."
+     }
+    },
+    {
+     "h": {
+      "uk": "Винятки",
+      "en": "Exceptions"
+     },
+     "p": {
+      "uk": "Пішак на початковій горизонталі ходить на два поля, тому квадрат рахують із наступної. Фігури на шляху короля теж важать.",
+      "en": "A pawn on its starting rank may move two, so count from one rank further. Obstacles in the king's path matter too."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Перед розміном останньої фігури порахуйте квадрат.",
+    "en": "Before trading the last piece, count the square."
+   },
+   "sources": [
+    "capablanca"
+   ],
+   "related": [
+    "opposition",
+    "wrong-bishop"
+   ],
+   "fen": "8/8/8/8/1k5P/8/8/K7 w - - 0 1",
+   "line": [
+    "1. h5",
+    "Kc5",
+    "2. h6",
+    "Kd6",
+    "3. h7",
+    "Ke7",
+    "4. h8=Q"
+   ]
+  },
+  {
+   "id": "opposition",
+   "category": "endgames",
+   "title": {
+    "uk": "Опозиція й ключові поля",
+    "en": "Opposition and key squares"
+   },
+   "intro": {
+    "uk": "У пішаковому ендшпілі важливо не лише де стоять королі, а й чий хід.",
+    "en": "In pawn endings it matters not only where the kings are but who is to move."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Опозиція",
+      "en": "Opposition"
+     },
+     "p": {
+      "uk": "Королі на одній лінії через одне поле: той, хто має ходити, мусить поступитися.",
+      "en": "Kings on one line with a square between: the side to move must give way."
+     }
+    },
+    {
+     "h": {
+      "uk": "Ключові поля",
+      "en": "Key squares"
+     },
+     "p": {
+      "uk": "Для пішака на 2–4 горизонталі це три поля на два ряди попереду нього. Якщо сильніший король зайняв одне з них, пішак пройде. Крайові пішаки підкоряються іншим правилам.",
+      "en": "For a pawn on ranks 2–4 they are the three squares two ranks ahead. If the stronger king reaches one, the pawn queens. Rook pawns follow other rules."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Спочатку вперед іде король, потім пішак.",
+    "en": "The king goes first, the pawn follows."
+   },
+   "sources": [
+    "capablanca"
+   ],
+   "related": [
+    "king-pawn",
+    "draws"
+   ],
+   "fen": "8/8/4k3/8/4K3/8/4P3/8 w - - 0 1",
+   "caption": {
+    "uk": "Хід білих: опозиція в чорних, але запасний хід пішаком e3 повертає її білим.",
+    "en": "White to move: Black holds the opposition, but the spare pawn move e3 hands it back to White."
+   }
+  },
+  {
+   "id": "rook-endings",
+   "category": "endgames",
+   "title": {
+    "uk": "Принципи турових закінчень",
+    "en": "Principles of rook endings"
+   },
+   "intro": {
+    "uk": "Турові ендшпілі трапляються найчастіше.",
+    "en": "Rook endings are the most common of all."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Активність",
+      "en": "Activity"
+     },
+     "p": {
+      "uk": "Активна тура часто варта пішака. Ставте туру позаду прохідного пішака — свого чи чужого.",
+      "en": "An active rook is often worth a pawn. Put it behind a passed pawn, yours or the opponent's."
+     }
+    },
+    {
+     "h": {
+      "uk": "Король",
+      "en": "The king"
+     },
+     "p": {
+      "uk": "Відрізаний від пішака король — головна причина поразок. Відрізайте чужого короля по вертикалі.",
+      "en": "A king cut off from the pawn is the main cause of defeat. Cut the enemy king off along a file."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Вивчіть дві позиції: Лусени й Філідора.",
+    "en": "Learn two positions: Lucena and Philidor."
+   },
+   "sources": [
+    "capablanca"
+   ],
+   "related": [
+    "lucena",
+    "philidor"
+   ]
+  },
+  {
+   "id": "lucena",
+   "category": "endgames",
+   "title": {
+    "uk": "Позиція Лусени",
+    "en": "The Lucena position"
+   },
+   "intro": {
+    "uk": "Головний спосіб виграти туровий ендшпіль із пішаком на сьомій.",
+    "en": "The key winning method with a pawn on the seventh."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Задум",
+      "en": "The idea"
+     },
+     "p": {
+      "uk": "Король стоїть перед пішаком і не може вийти через шахи. Тура відтісняє чужого короля й будує «міст» на четвертій горизонталі.",
+      "en": "The king stands before its pawn and cannot escape the checks. The rook pushes the enemy king away and builds a bridge on the fourth rank."
+     }
+    },
+    {
+     "h": {
+      "uk": "Міст",
+      "en": "The bridge"
+     },
+     "p": {
+      "uk": "Коли король виходить униз назустріч шахам, тура перекриває останній із них — і пішак перетворюється.",
+      "en": "As the king walks down toward the checking rook, your rook blocks the final check and the pawn queens."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Спершу відсуньте чужого короля, потім виводьте свого.",
+    "en": "First push the enemy king away, then bring yours out."
+   },
+   "sources": [
+    "capablanca"
+   ],
+   "related": [
+    "philidor",
+    "rook-endings"
+   ],
+   "fen": "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+   "line": [
+    "1. Rd1+",
+    "Ke7",
+    "2. Rd4",
+    "Ra1",
+    "3. Kc7",
+    "Rc1+",
+    "4. Kb6",
+    "Rb1+",
+    "5. Kc6",
+    "Rc1+",
+    "6. Kb5",
+    "Rb1+",
+    "7. Rb4"
+   ]
+  },
+  {
+   "id": "philidor",
+   "category": "endgames",
+   "title": {
+    "uk": "Захист Філідора",
+    "en": "The Philidor defence"
+   },
+   "intro": {
+    "uk": "Надійний спосіб зробити нічию без пішака.",
+    "en": "A reliable drawing method a pawn down."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Шоста горизонталь",
+      "en": "The sixth rank"
+     },
+     "p": {
+      "uk": "Король захисника стоїть перед пішаком, тура тримає шосту горизонталь (третю зі свого боку) й не пускає чужого короля.",
+      "en": "The defending king stands before the pawn and the rook holds the third rank from its side, keeping the attacking king out."
+     }
+    },
+    {
+     "h": {
+      "uk": "Перехід за спину",
+      "en": "Going behind"
+     },
+     "p": {
+      "uk": "Щойно пішак ступає на шосту, тура йде вниз і шахує ззаду: королю білих уже нема де сховатися.",
+      "en": "The moment the pawn advances to the sixth, the rook drops back and checks from behind; the king has no shelter left."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Чекайте на ряду, доки пішак не рушить, і тоді йдіть у тил.",
+    "en": "Wait on the rank until the pawn moves, then go behind."
+   },
+   "sources": [
+    "capablanca"
+   ],
+   "related": [
+    "lucena",
+    "rook-endings"
+   ],
+   "fen": "4k3/7R/r7/4PK2/8/8/8/8 w - - 0 1",
+   "line": [
+    "1. e6",
+    "Ra1",
+    "2. Kf6",
+    "Rf1+"
+   ]
+  },
+  {
+   "id": "wrong-bishop",
+   "category": "endgames",
+   "title": {
+    "uk": "Легкі фігури: «не той» слон",
+    "en": "Minor pieces: the wrong bishop"
+   },
+   "intro": {
+    "uk": "Зайві слон і пішак не завжди виграють.",
+    "en": "An extra bishop and pawn do not always win."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Крайовий пішак",
+      "en": "The rook pawn"
+     },
+     "p": {
+      "uk": "Якщо слон не контролює поле перетворення крайового пішака, а король захисника дістався кута, виграшу немає.",
+      "en": "If the bishop cannot control the rook pawn's promotion square and the defending king reaches that corner, there is no win."
+     }
+    },
+    {
+     "h": {
+      "uk": "Коні та слони",
+      "en": "Knights and bishops"
+     },
+     "p": {
+      "uk": "Слон сильніший у відкритих позиціях із пішаками на двох флангах, кінь — у закритих. Один кінь чи слон без пішаків мату не ставить.",
+      "en": "A bishop excels in open positions with pawns on both wings, a knight in closed ones. A lone minor piece cannot mate."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Перед спрощенням перевірте колір кутового поля.",
+    "en": "Before simplifying, check the colour of the corner square."
+   },
+   "sources": [
+    "capablanca"
+   ],
+   "related": [
+    "king-pawn",
+    "exchanges"
+   ],
+   "fen": "7k/8/5K1P/8/8/8/8/5B2 w - - 0 1",
+   "caption": {
+    "uk": "Нічия: світлопольний слон не проганяє короля з h8.",
+    "en": "A draw: the light-squared bishop cannot drive the king from h8."
+   }
+  },
+  {
+   "id": "origins",
+   "category": "history",
+   "title": {
+    "uk": "Походження шахів",
+    "en": "The origins of chess"
+   },
+   "intro": {
+    "uk": "Одного автора в шахів немає.",
+    "en": "Chess has no single inventor."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Індія та Персія",
+      "en": "India and Persia"
+     },
+     "p": {
+      "uk": "Найдавнішим виразним попередником вважають індійську чатурангу, відому приблизно з VI століття. У Персії гра стала шатранджем.",
+      "en": "The earliest clear ancestor is the Indian chaturanga, known from about the sixth century. In Persia it became shatranj."
+     }
+    },
+    {
+     "h": {
+      "uk": "Шлях у Європу",
+      "en": "The road to Europe"
+     },
+     "p": {
+      "uk": "Через арабомовний світ гра дісталася Іспанії та Італії близько X століття. Фігури тоді рухалися повільніше: ферзь — на одне поле по діагоналі.",
+      "en": "Through the Arabic-speaking world the game reached Spain and Italy around the tenth century. Pieces were slower then: the queen's ancestor moved one square diagonally."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Сучасні шахи — результат довгого шляху між культурами.",
+    "en": "Modern chess is the product of a long passage between cultures."
+   },
+   "sources": [
+    "iranica",
+    "wp-history"
+   ],
+   "related": [
+    "modern-rules"
+   ]
+  },
+  {
+   "id": "modern-rules",
+   "category": "history",
+   "title": {
+    "uk": "Народження сучасних правил",
+    "en": "How the modern rules arose"
+   },
+   "intro": {
+    "uk": "Наприкінці XV століття гра різко прискорилася.",
+    "en": "At the end of the fifteenth century the game became much faster."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Новий ферзь",
+      "en": "The new queen"
+     },
+     "p": {
+      "uk": "В Іспанії та Італії ферзь і слон отримали сучасну далекобійність. Мат у кілька ходів став реальним, і дебют набув ваги.",
+      "en": "In Spain and Italy the queen and bishop gained their modern range. Quick mates became possible and openings began to matter."
+     }
+    },
+    {
+     "h": {
+      "uk": "Поступове узгодження",
+      "en": "Slow standardisation"
+     },
+     "p": {
+      "uk": "Рокіровка, пат і перетворення ще століттями трактувалися по-різному. Єдині міжнародні правила утвердилися з появою FIDE (1924).",
+      "en": "Castling, stalemate and promotion varied for centuries. Uniform international rules settled after FIDE was founded in 1924."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Правила — теж частина історії гри.",
+    "en": "The rules themselves have a history."
+   },
+   "sources": [
+    "wp-history",
+    "fide"
+   ],
+   "related": [
+    "origins",
+    "romantic-era"
+   ]
+  },
+  {
+   "id": "romantic-era",
+   "category": "history",
+   "title": {
+    "uk": "Романтична доба й перші турніри",
+    "en": "The Romantic era and early tournaments"
+   },
+   "intro": {
+    "uk": "У XIX столітті цінували атаку й жертву.",
+    "en": "The nineteenth century prized attack and sacrifice."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Стиль",
+      "en": "The style"
+     },
+     "p": {
+      "uk": "Гамбіти приймали з честі, захист вважали другорядним. Андерсен і Морфі лишили партії, які вивчають досі.",
+      "en": "Gambits were accepted as a matter of honour and defence was secondary. Anderssen and Morphy left games still studied today."
+     }
+    },
+    {
+     "h": {
+      "uk": "Лондон 1851",
+      "en": "London 1851"
+     },
+     "p": {
+      "uk": "Один із перших великих міжнародних турнірів виграв Адольф Андерсен.",
+      "en": "Adolf Anderssen won one of the first great international tournaments."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Романтичні партії найкраще показують силу розвитку й відкритих ліній.",
+    "en": "Romantic games are the clearest lessons in development and open lines."
+   },
+   "sources": [
+    "wp-london",
+    "wp-history"
+   ],
+   "related": [
+    "modern-rules",
+    "classical-school",
+    "steinitz"
+   ]
+  },
+  {
+   "id": "classical-school",
+   "category": "history",
+   "title": {
+    "uk": "Класична школа",
+    "en": "The classical school"
+   },
+   "intro": {
+    "uk": "Атака повинна мати підстави.",
+    "en": "An attack needs grounds."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Ідея Стейніца",
+      "en": "Steinitz's idea"
+     },
+     "p": {
+      "uk": "Оцінювати позицію за сталими ознаками: структурою, слабкими полями, активністю. Накопичувати дрібні переваги й захищатися впевнено.",
+      "en": "Judge a position by lasting features: structure, weak squares, activity. Accumulate small edges and defend with confidence."
+     }
+    },
+    {
+     "h": {
+      "uk": "Продовження",
+      "en": "Continuation"
+     },
+     "p": {
+      "uk": "Зігберт Тарраш популяризував ці принципи, наголошуючи на просторі й рухливості фігур.",
+      "en": "Siegbert Tarrasch popularised these principles, stressing space and mobility."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Спершу перевага, потім атака.",
+    "en": "First an advantage, then the attack."
+   },
+   "sources": [
+    "wp-steinitz",
+    "wp-history"
+   ],
+   "related": [
+    "romantic-era",
+    "hypermodern",
+    "steinitz"
+   ]
+  },
+  {
+   "id": "hypermodern",
+   "category": "history",
+   "title": {
+    "uk": "Гіпермодернізм",
+    "en": "Hypermodernism"
+   },
+   "intro": {
+    "uk": "У 1920-х центр навчилися тримати здалеку.",
+    "en": "In the 1920s players learned to control the centre from afar."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Постаті",
+      "en": "The figures"
+     },
+     "p": {
+      "uk": "Арон Німцович, Ріхард Реті та інші показали, що великий пішаковий центр може стати ціллю.",
+      "en": "Aron Nimzowitsch, Richard Réti and others showed that a big pawn centre can become a target."
+     }
+    },
+    {
+     "h": {
+      "uk": "Спадок",
+      "en": "Legacy"
+     },
+     "p": {
+      "uk": "Фіанкетто й індійські захисти увійшли в повсякденну практику й доповнили класичні принципи, а не скасували їх.",
+      "en": "Fianchetto and Indian defences became everyday practice, complementing classical principles rather than replacing them."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Контроль центру не тотожний його заняттю.",
+    "en": "Controlling the centre is not the same as occupying it."
+   },
+   "sources": [
+    "wp-hypermodern"
+   ],
+   "related": [
+    "classical-school",
+    "indian"
+   ]
+  },
+  {
+   "id": "championship",
+   "category": "history",
+   "title": {
+    "uk": "Звання чемпіона світу",
+    "en": "The world championship"
+   },
+   "intro": {
+    "uk": "Від приватних матчів до системи відбору.",
+    "en": "From private matches to a qualification system."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Матчі",
+      "en": "Matches"
+     },
+     "p": {
+      "uk": "1886 року Стейніц переміг Цукерторта в матчі, який вважають першим офіційним. Довго умови матчу визначав чинний чемпіон.",
+      "en": "In 1886 Steinitz beat Zukertort in what counts as the first official match. For decades the champion set the terms."
+     }
+    },
+    {
+     "h": {
+      "uk": "FIDE і розкол",
+      "en": "FIDE and the split"
+     },
+     "p": {
+      "uk": "Після смерті Алехіна FIDE 1948 року провела матч-турнір. У 1993–2006 роках існували дві лінії чемпіонів, які потім об'єднали.",
+      "en": "After Alekhine's death FIDE held a match-tournament in 1948. From 1993 to 2006 there were two lines of champions, later reunified."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Перелік чемпіонів — зручна вісь для вивчення розвитку ідей.",
+    "en": "The line of champions is a useful thread for following the development of ideas."
+   },
+   "sources": [
+    "wp-champions"
+   ],
+   "related": [
+    "steinitz",
+    "botvinnik",
+    "kasparov"
+   ]
+  },
+  {
+   "id": "steinitz",
+   "category": "players",
+   "title": {
+    "uk": "Вільгельм Стейніц",
+    "en": "Wilhelm Steinitz"
+   },
+   "intro": {
+    "uk": "Перший офіційний чемпіон світу й теоретик позиційної гри.",
+    "en": "The first official world champion and the theorist of positional play."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Життя та титули",
+      "en": "Life and titles"
+     },
+     "p": {
+      "uk": "Народився 14 травня 1836 року в Празі, помер 12 серпня 1900 року в Нью-Йорку. Чемпіон світу 1886–1894. Титул втратив у матчі з Ласкером.",
+      "en": "Born 14 May 1836 in Prague, died 12 August 1900 in New York. World champion 1886–1894; lost the title to Lasker."
+     }
+    },
+    {
+     "h": {
+      "uk": "Стиль і внесок",
+      "en": "Style and legacy"
+     },
+     "p": {
+      "uk": "Почавши як атакувальний гравець, дійшов до думки, що атака виправдана лише за наявності переваги. Його принципи стали основою класичної школи.",
+      "en": "Beginning as an attacker, he concluded that an attack is justified only by an existing advantage. His principles founded the classical school."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Вчіться в нього оцінювати, перш ніж атакувати.",
+    "en": "Learn from him to evaluate before attacking."
+   },
+   "sources": [
+    "wp-steinitz"
+   ],
+   "related": [
+    "classical-school",
+    "lasker",
+    "championship"
+   ]
+  },
+  {
+   "id": "lasker",
+   "category": "players",
+   "title": {
+    "uk": "Емануїл Ласкер",
+    "en": "Emanuel Lasker"
+   },
+   "intro": {
+    "uk": "Чемпіон, який утримував титул найдовше.",
+    "en": "The champion who held the title longest."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Життя та титули",
+      "en": "Life and titles"
+     },
+     "p": {
+      "uk": "Народився 24 грудня 1868 року в Берліхені, помер 11 січня 1941 року в Нью-Йорку. Чемпіон світу 1894–1921. Був також доктором математики.",
+      "en": "Born 24 December 1868 in Berlinchen, died 11 January 1941 in New York. World champion 1894–1921; he also held a doctorate in mathematics."
+     }
+    },
+    {
+     "h": {
+      "uk": "Стиль і внесок",
+      "en": "Style and legacy"
+     },
+     "p": {
+      "uk": "Грав практично: вибирав продовження, незручні саме для цього суперника, чудово захищався й вигравав ендшпілі. Не плутайте його з Едвардом Ласкером, автором Chess Strategy.",
+      "en": "A practical fighter who chose lines awkward for the particular opponent, defended superbly and excelled in endgames. Not to be confused with Edward Lasker, author of Chess Strategy."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Важка позиція ще не програна: створюйте проблеми.",
+    "en": "A hard position is not yet lost: keep posing problems."
+   },
+   "sources": [
+    "wp-lasker"
+   ],
+   "related": [
+    "steinitz",
+    "capablanca"
+   ]
+  },
+  {
+   "id": "capablanca",
+   "category": "players",
+   "title": {
+    "uk": "Хосе Рауль Капабланка",
+    "en": "José Raúl Capablanca"
+   },
+   "intro": {
+    "uk": "Майстер ясної гри та ендшпілю.",
+    "en": "A master of clarity and the endgame."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Життя та титули",
+      "en": "Life and titles"
+     },
+     "p": {
+      "uk": "Народився 19 листопада 1888 року в Гавані, помер 8 березня 1942 року в Нью-Йорку. Чемпіон світу 1921–1927. Титул виграв у Ласкера, поступився Алехіну.",
+      "en": "Born 19 November 1888 in Havana, died 8 March 1942 in New York. World champion 1921–1927; took the title from Lasker and lost it to Alekhine."
+     }
+    },
+    {
+     "h": {
+      "uk": "Стиль і внесок",
+      "en": "Style and legacy"
+     },
+     "p": {
+      "uk": "Прості ходи, гармонія фігур, бездоганна техніка. Його Chess Fundamentals досі радять початківцям.",
+      "en": "Simple moves, harmonious pieces, fine technique. His Chess Fundamentals is still recommended to learners."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Ясність — сила: не ускладнюйте без потреби.",
+    "en": "Clarity is strength: do not complicate without need."
+   },
+   "sources": [
+    "wp-capablanca"
+   ],
+   "related": [
+    "alekhine",
+    "exchanges",
+    "rook-endings"
+   ]
+  },
+  {
+   "id": "alekhine",
+   "category": "players",
+   "title": {
+    "uk": "Олександр Алехін",
+    "en": "Alexander Alekhine"
+   },
+   "intro": {
+    "uk": "Чемпіон із рідкісною комбінаційною фантазією.",
+    "en": "A champion of rare combinative imagination."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Життя та титули",
+      "en": "Life and titles"
+     },
+     "p": {
+      "uk": "Народився 31 жовтня 1892 року в Москві, помер 24 березня 1946 року в Ешторілі. Чемпіон світу 1927–1935 і 1937–1946. Єдиний, хто помер, володіючи титулом. Значну частину життя прожив у Франції.",
+      "en": "Born 31 October 1892 in Moscow, died 24 March 1946 in Estoril. World champion 1927–1935 and 1937–1946, the only champion to die holding the title. He lived much of his life in France."
+     }
+    },
+    {
+     "h": {
+      "uk": "Стиль і внесок",
+      "en": "Style and legacy"
+     },
+     "p": {
+      "uk": "Глибока підготовка й динамічна гра по всій дошці. На його репутацію лягла тінь антисемітських статей, опублікованих під його ім'ям під час німецької окупації.",
+      "en": "Deep preparation and dynamic play across the whole board. His reputation is shadowed by antisemitic articles published under his name during the German occupation."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Атака народжується з активної позиції та праці над аналізом.",
+    "en": "Attacks grow from active positions and serious analysis."
+   },
+   "sources": [
+    "wp-alekhine"
+   ],
+   "related": [
+    "capablanca",
+    "botvinnik"
+   ]
+  },
+  {
+   "id": "botvinnik",
+   "category": "players",
+   "title": {
+    "uk": "Михайло Ботвинник",
+    "en": "Mikhail Botvinnik"
+   },
+   "intro": {
+    "uk": "Чемпіон, який зробив підготовку наукою.",
+    "en": "The champion who turned preparation into a science."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Життя та титули",
+      "en": "Life and titles"
+     },
+     "p": {
+      "uk": "Народився 17 серпня 1911 року в Куоккалі, помер 5 травня 1995 року в Москві. Чемпіон світу 1948–1957, 1958–1960 і 1961–1963. Інженер-електротехнік за фахом.",
+      "en": "Born 17 August 1911 in Kuokkala, died 5 May 1995 in Moscow. World champion 1948–1957, 1958–1960 and 1961–1963; an electrical engineer by profession."
+     }
+    },
+    {
+     "h": {
+      "uk": "Стиль і внесок",
+      "en": "Style and legacy"
+     },
+     "p": {
+      "uk": "Системна робота над дебютами, фізичною формою та власними помилками. Згодом очолював відому шахову школу.",
+      "en": "Systematic work on openings, fitness and his own mistakes. He later led a well-known chess school."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Аналізуйте власні поразки — це найдешевший учитель.",
+    "en": "Analyse your own losses; they are the cheapest teacher."
+   },
+   "sources": [
+    "wp-botvinnik"
+   ],
+   "related": [
+    "tal",
+    "petrosian",
+    "kasparov"
+   ]
+  },
+  {
+   "id": "tal",
+   "category": "players",
+   "title": {
+    "uk": "Михайло Таль",
+    "en": "Mikhail Tal"
+   },
+   "intro": {
+    "uk": "«Чарівник із Риги», майстер жертв.",
+    "en": "The Magician from Riga, a master of sacrifice."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Життя та титули",
+      "en": "Life and titles"
+     },
+     "p": {
+      "uk": "Народився 9 листопада 1936 року в Ризі, помер 28 червня 1992 року в Москві. Чемпіон світу 1960–1961: переміг Ботвинника й поступився йому в матчі-реванші.",
+      "en": "Born 9 November 1936 in Riga, died 28 June 1992 in Moscow. World champion 1960–1961: he beat Botvinnik and lost the return match."
+     }
+    },
+    {
+     "h": {
+      "uk": "Стиль і внесок",
+      "en": "Style and legacy"
+     },
+     "p": {
+      "uk": "Створював позиції, де розрахувати все неможливо, а ініціатива вирішує. Грав на найвищому рівні попри слабке здоров'я.",
+      "en": "He created positions too complex to calculate fully, where initiative decided, and stayed at the top despite poor health."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Ініціатива має практичну ціну, навіть коли аналіз не дає повної відповіді.",
+    "en": "Initiative has practical value even when analysis cannot settle the matter."
+   },
+   "sources": [
+    "wp-tal"
+   ],
+   "related": [
+    "botvinnik",
+    "petrosian"
+   ]
+  },
+  {
+   "id": "petrosian",
+   "category": "players",
+   "title": {
+    "uk": "Тигран Петросян",
+    "en": "Tigran Petrosian"
+   },
+   "intro": {
+    "uk": "Неперевершений майстер профілактики.",
+    "en": "An unrivalled master of prophylaxis."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Життя та титули",
+      "en": "Life and titles"
+     },
+     "p": {
+      "uk": "Народився 17 червня 1929 року в Тбілісі, помер 13 серпня 1984 року в Москві. Чемпіон світу 1963–1969: переміг Ботвинника, захистив титул проти Спаського 1966 року й поступився йому 1969-го.",
+      "en": "Born 17 June 1929 in Tbilisi, died 13 August 1984 in Moscow. World champion 1963–1969: he beat Botvinnik, defended against Spassky in 1966 and lost to him in 1969."
+     }
+    },
+    {
+     "h": {
+      "uk": "Стиль і внесок",
+      "en": "Style and legacy"
+     },
+     "p": {
+      "uk": "Бачив загрози задовго до того, як вони виникали, і часто жертвував якість заради позиційної надійності.",
+      "en": "He saw threats long before they appeared and often gave up the exchange for positional security."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Запобігти загрозі зазвичай легше, ніж відбити її.",
+    "en": "Preventing a threat is usually easier than meeting it."
+   },
+   "sources": [
+    "wp-petrosian"
+   ],
+   "related": [
+    "planning",
+    "tal",
+    "fischer"
+   ]
+  },
+  {
+   "id": "fischer",
+   "category": "players",
+   "title": {
+    "uk": "Боббі Фішер",
+    "en": "Bobby Fischer"
+   },
+   "intro": {
+    "uk": "Одинак, який перервав гегемонію радянської школи.",
+    "en": "The lone player who broke the Soviet hold on the title."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Життя та титули",
+      "en": "Life and titles"
+     },
+     "p": {
+      "uk": "Народився 9 березня 1943 року в Чикаго, помер 17 січня 2008 року в Рейк'явіку. Чемпіон світу 1972–1975: переміг Спаського в Рейк'явіку. 1975 року не захищав титул, і чемпіоном оголосили Карпова.",
+      "en": "Born 9 March 1943 in Chicago, died 17 January 2008 in Reykjavik. World champion 1972–1975 after beating Spassky in Reykjavik. He did not defend in 1975 and Karpov was named champion."
+     }
+    },
+    {
+     "h": {
+      "uk": "Стиль і внесок",
+      "en": "Style and legacy"
+     },
+     "p": {
+      "uk": "Точна, енергійна гра, чудова дебютна підготовка. Пізніші публічні висловлювання Фішера, зокрема антисемітські, були широко засуджені.",
+      "en": "Precise, energetic play and superb opening preparation. His later public statements, antisemitic ones included, were widely condemned."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Ясний план і точність здатні перемогти цілу систему.",
+    "en": "A clear plan and accuracy can overcome a whole system."
+   },
+   "sources": [
+    "wp-fischer"
+   ],
+   "related": [
+    "karpov",
+    "championship"
+   ]
+  },
+  {
+   "id": "karpov",
+   "category": "players",
+   "title": {
+    "uk": "Анатолій Карпов",
+    "en": "Anatoly Karpov"
+   },
+   "intro": {
+    "uk": "Віртуоз позиційного тиску.",
+    "en": "A virtuoso of positional pressure."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Життя та титули",
+      "en": "Life and titles"
+     },
+     "p": {
+      "uk": "Народився 23 травня 1951 року в Златоусті. Чемпіон світу 1975–1985 та чемпіон FIDE 1993–1999. Провів із Каспаровим кілька матчів за титул.",
+      "en": "Born 23 May 1951 in Zlatoust. World champion 1975–1985 and FIDE champion 1993–1999; he played several title matches against Kasparov."
+     }
+    },
+    {
+     "h": {
+      "uk": "Стиль і внесок",
+      "en": "Style and legacy"
+     },
+     "p": {
+      "uk": "Обмежував можливості суперника тихими ходами й використовував найменшу неточність.",
+      "en": "He restricted the opponent with quiet moves and used the slightest inaccuracy."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Спершу відберіть у суперника активність.",
+    "en": "First take away the opponent's activity."
+   },
+   "sources": [
+    "wp-karpov"
+   ],
+   "related": [
+    "kasparov",
+    "piece-activity"
+   ]
+  },
+  {
+   "id": "kasparov",
+   "category": "players",
+   "title": {
+    "uk": "Гаррі Каспаров",
+    "en": "Garry Kasparov"
+   },
+   "intro": {
+    "uk": "Динаміка, підготовка й енергія на найвищому рівні.",
+    "en": "Dynamics, preparation and energy at the highest level."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Життя та титули",
+      "en": "Life and titles"
+     },
+     "p": {
+      "uk": "Народився 13 квітня 1963 року в Баку. Беззаперечний чемпіон світу 1985–1993, класичний — 1993–2000; поступився Крамнику. 1997 року програв матч комп'ютеру Deep Blue.",
+      "en": "Born 13 April 1963 in Baku. Undisputed world champion 1985–1993 and classical champion until 2000, when he lost to Kramnik. In 1997 he lost a match to the computer Deep Blue."
+     }
+    },
+    {
+     "h": {
+      "uk": "Стиль і внесок",
+      "en": "Style and legacy"
+     },
+     "p": {
+      "uk": "Ініціатива з перших ходів, глибокі дебютні новинки, складний розрахунок.",
+      "en": "Initiative from the first moves, deep opening novelties and complex calculation."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Динаміка компенсує матеріал, якщо фігури працюють разом.",
+    "en": "Activity can repay material when the pieces work together."
+   },
+   "sources": [
+    "wp-kasparov"
+   ],
+   "related": [
+    "karpov",
+    "polgar",
+    "championship"
+   ]
+  },
+  {
+   "id": "polgar",
+   "category": "players",
+   "title": {
+    "uk": "Юдіт Полгар",
+    "en": "Judit Polgár"
+   },
+   "intro": {
+    "uk": "Найсильніша шахістка в історії.",
+    "en": "The strongest woman player in history."
+   },
+   "sections": [
+    {
+     "h": {
+      "uk": "Життя та титули",
+      "en": "Life and titles"
+     },
+     "p": {
+      "uk": "Народилася 23 липня 1976 року в Будапешті. Стала гросмейстеринею 1991 року у 15 років. Найвищий рейтинг — 2735 (2005), входила до світової десятки. Завершила кар'єру 2014 року.",
+      "en": "Born 23 July 1976 in Budapest. Became a grandmaster in 1991 at fifteen. Peak rating 2735 (2005); she reached the world top ten and retired in 2014."
+     }
+    },
+    {
+     "h": {
+      "uk": "Стиль і внесок",
+      "en": "Style and legacy"
+     },
+     "p": {
+      "uk": "Гостра атакувальна гра й участь у відкритих турнірах нарівні з чоловіками.",
+      "en": "Sharp attacking play, competing in open events on equal terms with men."
+     }
+    }
+   ],
+   "takeaway": {
+    "uk": "Рівень визначають праця й практика проти сильних суперників.",
+    "en": "Strength comes from work and practice against strong opposition."
+   },
+   "sources": [
+    "wp-polgar"
+   ],
+   "related": [
+    "kasparov",
+    "tal"
+   ]
+  }
+ ]
+}
