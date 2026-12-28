@@ -1,6 +1,6 @@
 (() => {
   const EN = {
-    'ШАХИ':'CHESS', 'Локальна гра':'Local chess', 'Працює локально':'Runs locally', 'Мережа лише для імпорту':'Network only for imports',
+    'ШАХИ':'CHESS', 'Локальна гра':'Local chess', 'Клуб-бібліотека':'Club library', 'Читальний зал':'Reading room', 'Працює локально':'Runs locally', 'Мережа лише для імпорту':'Network only for imports',
     'Головна':'Home', 'Партія':'Game', 'Навчання':'Library', 'Статистика':'Statistics', 'Профіль':'Profile', 'Налаштування':'Settings',
     'РОБОЧИЙ СТІЛ':'WORKSPACE', 'Локально':'Local',
     'ШАХОВИЙ ПРОСТІР · 00':'CHESS ROOM · 00', 'Партії, класичні позиції та власний рейтинг — на одному місці.':'Games, classic positions and your rating in one place.', 'Почати партію':'Start a game',
@@ -57,6 +57,7 @@
    "Статті": "Articles",
    "Відомі партії": "Famous games",
    "Книжкові нотатки": "Book notes",
+   "Статті написані для цього проєкту; книжкові нотатки — перекази ідей, не дослівні уривки. У читальному залі — повні тексти із суспільного надбання. Зовнішні задачі відкривають Lichess і потребують інтернету; сама шахова програма працює офлайн.": "The articles were written for this project; the book notes are summaries of ideas, not quotations. The reading room holds complete public-domain texts. External puzzles open on Lichess and need the internet; the app itself works offline.",
    "Статті написані для цього проєкту; книжкові нотатки — перекази ідей, не дослівні уривки. Зовнішні задачі відкривають Lichess і потребують інтернету; сама шахова програма працює офлайн.": "The articles were written for this project; the book notes are summaries of ideas, not quotations. External puzzles open on Lichess and need the internet; the app itself works offline.",
    "ОСОБИСТИЙ ПРОГРЕС · 03": "PERSONAL PROGRESS · 03",
    "Рейтинг і результати зіграних партій.": "Rating and results of your games.",

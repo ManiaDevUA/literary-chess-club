@@ -1,0 +1,107 @@
+/* Old club-library dressing. Uses only fonts already on the device and CSS-drawn textures. */
+:root {
+  --serif: "Palatino Linotype", "Book Antiqua", Palatino, "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --brass: #a8854a;
+}
+body:not([data-theme]) {
+  --ink:#2e2218; --ink-soft:#5a4836; --muted:#86745c; --paper:#ebdfc3; --paper-deep:#dfd0ae; --line:#bfa878;
+  --panel:#f5ecd6; --green:#3f5a45; --green-dark:#2b412f; --green-pale:#dcdab8; --orange:#8c3b2a; --orange-pale:#ead2bd;
+  --board-light:#e6cf9f; --board-dark:#8a5a36; --white-piece:#fff8e6; --black-piece:#23160d; --shadow:0 14px 34px rgba(60,38,16,.22);
+}
+body, button, select, input { font-family: var(--serif); }
+body {
+  background-image:
+    radial-gradient(ellipse at 50% 0, rgba(255,250,230,.28), transparent 60%),
+    repeating-linear-gradient(0deg, rgba(110,80,40,.028) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(90deg, rgba(110,80,40,.022) 0 1px, transparent 1px 5px);
+}
+
+/* Walnut shelf on the left */
+.rail, body[data-theme] .rail {
+  border-right: 5px solid var(--brass);
+  box-shadow: inset -3px 0 0 rgba(0,0,0,.35), 4px 0 18px rgba(30,16,6,.25);
+}
+body:not([data-theme]) .rail {
+  color:#f1e4c6;
+  background: repeating-linear-gradient(90deg, rgba(0,0,0,.14) 0 2px, transparent 2px 9px, rgba(255,210,150,.035) 9px 11px, transparent 11px 23px),
+    linear-gradient(180deg, #4a2c19, #2c1a0e);
+}
+body:not([data-theme]) .nav-item { color:#d9c59f; }
+body:not([data-theme]) .nav-item.active { background:rgba(214,178,112,.18); color:#fff4da; border-left-color:#d6b270; }
+body:not([data-theme]) .brand-copy small,
+body:not([data-theme]) .local-note small,
+body:not([data-theme]) .profile-mini-copy small { color:#bca57d; }
+.brand-mark { border:1px solid var(--brass); border-radius:50%; width:42px; height:42px; font-size:28px; }
+.nav-item { font-size:14px; letter-spacing:.02em; }
+
+/* Printed-page typography */
+h1, h2, h3, .reading-title { font-family: var(--serif); letter-spacing: 0; }
+h1 { font-variant: small-caps; font-weight: 600; letter-spacing: .03em; }
+.page-heading { border-bottom: 3px double var(--brass); margin-bottom: 18px; }
+.page-heading h1::after { content:" ❦"; color:var(--brass); font-size:.6em; }
+.page-subtitle { font-style: italic; font-size: 14px; }
+.eyebrow, .section-label, .library-index-heading { font-variant: small-caps; text-transform: lowercase; font-size: 12px; letter-spacing: .1em; }
+.topbar { border-bottom-color: var(--brass); }
+
+/* Brass-edged cards */
+.library-main, .stats-card, .settings-section, .profile-view-card, .stat-tile, .home-animation-panel,
+.home-history-panel, .home-project-block, .modal {
+  border: 1px solid var(--brass);
+  box-shadow: inset 0 0 0 4px var(--panel), inset 0 0 0 5px rgba(168,133,74,.55), var(--shadow);
+}
+.primary-button, .secondary-button { border-radius: 2px; font-variant: small-caps; font-size: 14px; letter-spacing: .06em; }
+.primary-button { border-color: var(--brass); box-shadow: inset 0 0 0 2px rgba(240,215,160,.28); }
+body:not([data-theme]) .primary-button { background:#5b2e1f; color:#fbeeca; }
+body:not([data-theme]) .primary-button:hover { background:#431f14; }
+body:not([data-theme]) .secondary-button { background:#f3e8cd; border-color:var(--brass); color:var(--ink); }
+body:not([data-theme]) .library-main, body:not([data-theme]) .icon-button:hover { background-color:var(--panel); }
+body:not([data-theme]) .library-index-item:hover { background:#e2d2ab; }
+body:not([data-theme]) .library-index-item.active { background:#ddcb9f; border-left-color:#7a3b26; }
+body:not([data-theme]) .library-index-item b, body:not([data-theme]) .library-tab.active { color:var(--ink); }
+body:not([data-theme]) .clock { background:#f3e8cd; color:var(--ink-soft); }
+body:not([data-theme]) .clock.active-clock { background:#fff6de; color:var(--ink); border-color:var(--brass); }
+
+/* Wooden board with a brass inlay */
+.chessboard { border: 2px solid var(--brass); outline: 9px solid #3d2414; outline-offset: 0; box-shadow: 0 0 0 11px var(--brass), var(--shadow); }
+.board-wrap { padding: 28px 30px; }
+.files-top, .files-bottom { left:30px; right:30px; }
+.files-top { top:2px; } .files-bottom { bottom:2px; }
+.ranks-top, .ranks-left, .ranks-right { top:28px; bottom:28px; }
+.ranks-left { left:6px; } .ranks-right { right:6px; }
+body:not([data-theme]) .square.dark .coord { color:#f6e6c4; }
+body:not([data-theme]) .square.light .coord { color:#6d4526; }
+
+/* Text sizes: old books were set comfortably large */
+.library-index-item b { font-size: 13px; }
+.library-index-item small { font-size: 11px; }
+.library-tab { font-size: 13px; font-variant: small-caps; letter-spacing: .05em; }
+.article-body p, .article-body li { font-family: var(--serif); font-size: 15px; line-height: 1.75; }
+
+/* Reading room */
+.shelf-item b { font-variant: small-caps; letter-spacing: .04em; }
+.shelf-controls { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0; }
+.shelf-controls select { flex:1 1 220px; min-width:0; padding:8px; border:1px solid var(--line); background:var(--panel); color:var(--ink); }
+.book-page { max-width: 66ch; margin: 0 auto; font-size: var(--book-size, 17px); line-height: 1.75; }
+.book-page p { margin: 0; text-indent: 1.4em; text-align: justify; hyphens: auto; }
+.book-page p:first-of-type { text-indent: 0; }
+.book-page p:first-of-type::first-letter { float:left; font-size:3.1em; line-height:.95; padding:2px 8px 0 0; color:var(--orange); }
+.book-page pre { font: .88em/1.55 var(--serif); white-space: pre-wrap; margin: 1em 0; padding-left: 1em; tab-size: 4; }
+.book-page h4 { text-align:center; font-variant:small-caps; margin:2em 0 1em; }
+.book-end { text-align:center; color:var(--brass); margin:22px 0 4px; }
+@media (max-width: 680px) {
+  .board-wrap { padding: 24px 22px; }
+  .files-top, .files-bottom { left:22px; right:22px; }
+  .ranks-left, .ranks-right { top:24px; bottom:24px; }
+  .ranks-left { left:2px; } .ranks-right { right:2px; }
+  .chessboard { outline-width:6px; box-shadow:0 0 0 7px var(--brass); }
+  .book-page p { text-align:left; }
+}
+
+/* Library tabs get a full shelf; search sits beneath */
+.library-toolbar { flex-direction:column; align-items:stretch; gap:6px; }
+.library-search { align-self:flex-end; margin-bottom:8px; }
+.knight-tour-board { border:2px solid var(--brass); outline:7px solid #3d2414; box-shadow:0 0 0 9px var(--brass), var(--shadow); }
+.knight-tour-board { margin:9px; }
+body:not([data-theme]) .knight-tour-lines line { stroke:#f3d596; }
+.tour-cell.light { background:var(--board-light); }
+.tour-cell.dark { background:var(--board-dark); }

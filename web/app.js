@@ -952,6 +952,7 @@ function renderLibrary() {
   const library = window.CHESS_LIBRARY;
   if (!library) return;
   if (libraryTab === 'articles' || libraryTab === 'famous') { window.CLUB_LIBRARY.render(libraryTab); return; }
+  if (libraryTab === 'shelf') { window.CLUB_READING.render(); return; }
   const query = ($('#library-search')?.value || '').trim().toLocaleLowerCase('uk-UA');
   const index = $('#library-index');
   const main = $('#library-main');

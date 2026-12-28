@@ -29,6 +29,7 @@ The library matters as much as the board.
 - Play a bot (five levels or your own opponent), another person on the same computer, or watch two bots. Bots think on your machine.
 - Clocks for two-player games, move history, save/load (JSON), FEN, PGN export, drag-and-drop or click.
 - Library: 54 articles (fundamentals, tactics, openings, strategy, endgames, history, players), 5 annotated historical games with a move viewer, book notes, study positions, puzzle-theme links; search, category filter and sorting.
+- Reading room: full public-domain texts (Capablanca, Carroll, Bird, Franklin, Poe, Bierce), mostly in English; Franklin also in Ukrainian. Offline.
 - Coach Beho: 7 lessons that unlock one by one.
 - Six themes; Ukrainian and English interface.
 - Profile with rating history, backup export/import, optional import of a public Chess.com profile.

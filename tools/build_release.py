@@ -4,7 +4,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-NAME = "literary-chess-club-1.0.0"
+NAME = "literary-chess-club-1.1.0"
 FILES = ["*.py", "*.md", "*.bat", "*.sh", "LICENSE", "requirements.txt", ".gitignore", ".gitattributes", "data/.keep",
          "engines/README.txt", "web/**/*", "tests/*.py", "tests/*.cjs", "tools/*.py", "docs/**/*"]
 # The downloadable build leaves out development files.

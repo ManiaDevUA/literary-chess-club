@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0
+- Reading room with six public-domain works and a Ukrainian translation of Franklin's "The Morals of Chess".
+- Interface restyled as an old club library.
+
 ## 1.0.0 — 2026-12-28
 
 ### Added

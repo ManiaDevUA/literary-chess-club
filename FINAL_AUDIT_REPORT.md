@@ -29,7 +29,7 @@ The library existed in Ukrainian only; its older parts now also have English.
 
 ## Sources, copyright and licensing
 See CONTENT_SOURCES.md and ASSET_LICENSES.md. No third-party files, fonts, audio or photographs are included.
-Open point: the origin of the Beho mascot image is not recorded and could not be verified.
+Update (1.1.0): the owner states that the Beho mascot image was generated with an AI image tool; the tool was not recorded. Book texts and their status are listed in CONTENT_SOURCES.md.
 Biography dates and title years and the five game scores were checked against Wikipedia; other statements in the
 articles rest on general chess knowledge and were not individually checked against the listed references.
 Reference links were not all opened. The Ukrainian and English texts were AI-written and have not been reviewed by a human editor.
@@ -68,7 +68,7 @@ Content-Length. Remaining: no authentication; any local process can use the loca
 Static files are small (no libraries). Bot moves are capped at about 8 s; level 5 usually completes depth 4 within that.
 
 ## Release readiness
-Ready for a public source release and an itch.io download, after the owner confirms the mascot's provenance
+Ready for a public source release and an itch.io download, with the rights notes in ASSET_LICENSES.md and CONTENT_SOURCES.md
 and ideally after a human proofreads the library.
 
 ## Recommendations (not done)

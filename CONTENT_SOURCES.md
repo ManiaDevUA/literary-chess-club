@@ -31,6 +31,22 @@ The sources below are references for facts; their text is not redistributed. Wik
 
 The home page also cites The Metropolitan Museum of Art publication "Chess: East and West, Past and Present" (link only).
 
+## Reading room (`web/content/books/`)
+Complete texts of works in the public domain, built by `tools/build_books.py` (files fetched 2026-12-28). They are not under the MIT license; no rights are claimed in them.
+
+| Work | Author (died) | First published | Text taken from |
+|---|---|---|---|
+| Chess Fundamentals | J. R. Capablanca (1942) | 1921 | https://www.gutenberg.org/ebooks/33870 |
+| Through the Looking-Glass | Lewis Carroll (1898) | 1871 | https://www.gutenberg.org/ebooks/12 |
+| Chess History and Reminiscences | H. E. Bird (1908; some catalogues say 1906) | 1893 | https://www.gutenberg.org/ebooks/4902 |
+| The Morals of Chess | Benjamin Franklin (1790) | 1786 | https://en.wikisource.org/wiki/The_Morals_of_Chess_(1841) |
+| Maelzel's Chess-Player | Edgar Allan Poe (1849) | 1836 | https://en.wikisource.org/wiki/Maelzel%27s_Chess-Player |
+| Moxon's Master | Ambrose Bierce (c. 1914) | 1899 | https://en.wikisource.org/wiki/The_Collected_Works_of_Ambrose_Bierce/Volume_3/Moxon%27s_Master |
+
+Publisher boilerplate, illustrations, diagrams and page numbers were removed. The later (1930s) preface of the Capablanca printing was left out,
+because its US status was not checked. The Ukrainian translation of Franklin was made for this project and is MIT.
+Public-domain status was assessed for the United States and for "life of the author + 70 years" countries; other countries may differ.
+
 ## Game scores
 Move records are historical facts. Each was compared with the Wikipedia page below and replayed move by move by the project's engine.
 

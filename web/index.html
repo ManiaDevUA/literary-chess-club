@@ -6,9 +6,11 @@
   <meta name="theme-color" content="#202b27">
   <title>Шахи — локальна гра</title>
   <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/antique.css">
   <script src="/library.js" defer></script>
   <script src="/i18n.js" defer></script>
   <script src="/articles.js" defer></script>
+  <script src="/reading.js" defer></script>
   <script src="/app.js" defer></script>
 </head>
 <body>
@@ -16,7 +18,7 @@
     <aside class="rail">
       <a class="brand" href="#home" aria-label="Шахи — головна">
         <span class="brand-mark">♞</span>
-        <span class="brand-copy"><b>ШАХИ</b><small>Локальна гра</small></span>
+        <span class="brand-copy"><b>ШАХИ</b><small>Клуб-бібліотека</small></span>
       </a>
       <div class="rail-rule"></div>
       <nav class="main-nav" aria-label="Головна навігація">
@@ -179,6 +181,7 @@
         <div class="library-toolbar">
           <div class="library-tabs" role="tablist" aria-label="Розділи бібліотеки">
             <button class="library-tab active" data-library-tab="articles">Статті</button>
+            <button class="library-tab" data-library-tab="shelf">Читальний зал</button>
             <button class="library-tab" data-library-tab="famous">Відомі партії</button>
             <button class="library-tab" data-library-tab="books">Книжкові нотатки</button>
             <button class="library-tab" data-library-tab="positions">Позиції на дошці</button>
@@ -192,7 +195,7 @@
           <aside class="library-index" id="library-index" aria-label="Зміст бібліотеки"></aside>
           <section class="library-main" id="library-main" aria-live="polite"></section>
         </div>
-        <p class="library-footnote">Статті написані для цього проєкту; книжкові нотатки — перекази ідей, не дослівні уривки. Зовнішні задачі відкривають Lichess і потребують інтернету; сама шахова програма працює офлайн.</p>
+        <p class="library-footnote">Статті написані для цього проєкту; книжкові нотатки — перекази ідей, не дослівні уривки. У читальному залі — повні тексти із суспільного надбання. Зовнішні задачі відкривають Lichess і потребують інтернету; сама шахова програма працює офлайн.</p>
       </section>
 
       <section class="view" id="view-profile">

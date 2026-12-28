@@ -18,6 +18,8 @@ Ukrainian and English. Six themes. Your data stays on your computer.
 - Coach with progressive lessons
 - Profile, rating history, backups
 
+- Reading room with six public-domain chess works, readable offline.
+
 ## Install
 1. Install Python 3.10+ (python.org).
 2. Unzip into a folder you can write to.

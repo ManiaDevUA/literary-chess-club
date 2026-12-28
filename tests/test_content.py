@@ -54,5 +54,19 @@ class RobustnessTests(unittest.TestCase):
             self.assertEqual(len(list((Path(folder) / "backups").glob("*before-import*"))), 1)
 
 
+class ReadingRoomTests(unittest.TestCase):
+    def test_every_listed_book_is_complete_and_unbranded(self):
+        folder = Path(__file__).resolve().parents[1] / "web" / "content" / "books"
+        index = json.loads((folder / "index.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(index), 7)
+        for entry in index:
+            text = (folder / f"{entry['id']}.json").read_text(encoding="utf-8")
+            book = json.loads(text)
+            self.assertEqual(len(book["chapters"]), entry["chapters"])
+            self.assertTrue(all(chapter["blocks"] for chapter in book["chapters"]))
+            self.assertNotIn("gutenberg", text.lower())
+            self.assertNotIn("All rights reserved", text)
+
+
 if __name__ == "__main__":
     unittest.main()
